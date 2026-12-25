@@ -29,12 +29,12 @@ ROTULO_FORA = {
         "PE": (-33.5, -8.5),
         "AL": (-33.5, -10.5),
         "SE": (-33.5, -12.5),
+        "DF": (-33.5, -14.5),
+        "ES": (-37.5, -20.0),
+        "RJ": (-39.5, -23.8),
     },
     "Região": {},
 }
-
-# Afastar rótulos vizinhos (graus de longitude): o mapa esconde textos próximos
-ROTULO_DESVIO = {"GO": -0.6}   # abre espaço para o DF
 
 CHAMADA_COR, CHAMADA_LARGURA = TEXTO_FRACO, 0.8
 CHAMADA_RECUO = 0.8        # graus a leste da ponta da linha, onde fica o texto
@@ -100,7 +100,7 @@ def _criar_rotulos(malha, base, df, cfg, coluna, tamanho, fora):
             continue
 
         lon, lat, lista = grupos[_cor_texto(cores.get(id_))]
-        lon.append(ponto.x + ROTULO_DESVIO.get(texto, 0))
+        lon.append(ponto.x)
         lat.append(ponto.y)
         lista.append(texto)
 

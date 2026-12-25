@@ -26,7 +26,7 @@ CSS = """
 .card .valor{margin-left:auto;font-weight:700}
 .card hr{border:none;border-top:1px solid var(--borda);margin:16px 0}
 .card .linha{display:flex;justify-content:space-between;align-items:baseline;margin:8px 0}
-.card .linha strong{font-size:1.15rem}
+.card .linha strong{font-size:1.15rem;white-space:nowrap}
 .card .aviso{color:var(--aviso);font-size:.95rem;margin:8px 0}
 .card .rodape{color:var(--texto-fraco);font-size:.78rem;line-height:1.45}
 .card .rodape .sec{font-size:.7rem;margin:12px 0 4px}
