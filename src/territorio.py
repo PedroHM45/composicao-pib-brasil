@@ -13,7 +13,6 @@ class Uf(NamedTuple):
 # Listar as regiões na ordem de exibição
 REGIOES = ["Norte", "Nordeste", "Centro-Oeste", "Sudeste", "Sul"]
 
-# Mapear código da UF para seus dados
 UF = {
     "11": Uf("RO", "Rondônia", "Norte"),
     "12": Uf("AC", "Acre", "Norte"),
@@ -47,18 +46,15 @@ UF = {
 
 def adicionar_territorio(df):
     """Adicionar UF, sigla e região a partir do código do município."""
-    # Copiar para preservar o original
     out = df.copy()
 
     # Extrair código da UF (2 primeiros dígitos)
     out["uf_cod"] = out["cod"].str[:2]
 
-    # Recusar códigos de UF desconhecidos
     desconhecidos = set(out["uf_cod"]) - set(UF)
     if desconhecidos:
         raise ValueError(f"Códigos de UF desconhecidos: {sorted(desconhecidos)}")
 
-    # Mapear sigla, nome e região
     out["uf_sigla"] = out["uf_cod"].map(lambda c: UF[c].sigla)
     out["uf_nome"] = out["uf_cod"].map(lambda c: UF[c].nome)
     out["regiao"] = out["uf_cod"].map(lambda c: UF[c].regiao)

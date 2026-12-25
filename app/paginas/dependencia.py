@@ -1,15 +1,16 @@
 """Página 3: dependência da administração pública (ato 2)."""
 import streamlit as st
 
-from componentes import br, mostrar_cartao
+from componentes import mostrar_cartao
 from dados import carregar_base
-from graficos_dependencia import fig_dispersao, fig_regiao_porte, mapa_dependencia
-from ranking_dependencia import mostrar_ranking_dependencia
+from formato import br
+from graficos_dependencia import (
+    COL_ADM, fig_dispersao, fig_regiao_porte, mapa_dependencia,
+)
+from ranking import escolher_nivel, mostrar_ranking_setor
 from src.indicadores import correlacao_renda, setor_dominante
+from src.textos import PERGUNTAS
 
-COL = "part_vab_adm_publica"
-
-# Definir o estilo dos números em destaque
 CSS_LEITURA = """
 <style>
 .card .num{font-size:2.2rem;font-weight:700;color:var(--ouro);line-height:1.1;margin-top:14px}
@@ -18,19 +19,16 @@ CSS_LEITURA = """
 </style>
 """
 
-# Escolher o gráfico da coluna 2 e o nível do ranking (sidebar)
 grafico = st.sidebar.radio("Gráfico", ["Mapa", "Região × porte", "Dependência × renda"])
-rotulo = st.sidebar.radio("Ranking", ["Municípios", "Estados"])
-nivel_ranking = {"Municípios": "Município", "Estados": "Estado"}[rotulo]
+nivel_ranking = escolher_nivel()
 
-# Preparar a base e identificar o setor de maior peso de cada município
 base = carregar_base("Município")
 dominante = setor_dominante(base).dropna()
 n_dom = int((dominante == "vab_adm_publica").sum())
 p_dom = n_dom / len(dominante) * 100
 
 # Identificar o perfil dependente: o de maior peso médio da adm. pública
-perfil_dep = base.groupby("perfil")[COL].mean().idxmax()
+perfil_dep = base.groupby("perfil")[COL_ADM].mean().idxmax()
 dep = base[base["perfil"] == perfil_dep]
 n_dep = len(dep)
 p_pop = dep["populacao"].sum() / base["populacao"].sum() * 100
@@ -38,17 +36,13 @@ p_pib = dep["pib"].sum() / base["pib"].sum() * 100
 mediana = base["pib_per_capita"].median()
 p_abaixo = (dep["pib_per_capita"] < mediana).mean() * 100
 
-# Calcular o peso mediano da adm. pública por região
-medianas = base.groupby("regiao")[COL].median().sort_values(ascending=False)
+medianas = base.groupby("regiao")[COL_ADM].median().sort_values(ascending=False)
 por_regiao = " · ".join(f"{r} {br(v, 1)}%" for r, v in medianas.items())
 
-# Calcular a correlação entre o peso da adm. pública e a renda
-rho = correlacao_renda(base, COL)
+rho = correlacao_renda(base, COL_ADM)
 
-# Dividir a página em três colunas
 col_leitura, col_grafico, col_ranking = st.columns([1, 2.4, 1.3])
 
-# Coluna 2: exibir o gráfico escolhido
 with col_grafico:
     if grafico == "Mapa":
         st.plotly_chart(mapa_dependencia(), width="stretch", key="mapa_dependencia")
@@ -57,10 +51,9 @@ with col_grafico:
     else:
         st.plotly_chart(fig_dispersao(), width="stretch", key="dispersao_dependencia")
 
-# Coluna 1: exibir a pergunta, os números e a leitura
 with col_leitura:
     corpo = (
-        '<div class="texto">Quem depende da administração pública?</div>'
+        f'<div class="texto">{PERGUNTAS["dependencia"]}</div>'
         f'<div class="num">{br(p_dom, 1)}%</div>'
         f'<div class="rot">dos municípios ({br(n_dom, 0)}) têm a adm. pública como maior setor</div>'
         f'<div class="num">{br(n_dep, 0)}</div>'
@@ -76,6 +69,8 @@ with col_leitura:
     )
     mostrar_cartao("Dependência", corpo, CSS_LEITURA)
 
-# Coluna 3: exibir o ranking
 with col_ranking:
-    mostrar_ranking_dependencia(nivel_ranking)
+    mostrar_ranking_setor(
+        nivel_ranking, "vab_adm_publica", "Maior dependência",
+        "Maior peso da adm. pública na economia.",
+    )

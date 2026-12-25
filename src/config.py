@@ -1,7 +1,6 @@
 """Constantes compartilhadas por todos os módulos."""
 from pathlib import Path
 
-# Definir pastas do projeto
 RAIZ = Path(__file__).resolve().parents[1]
 RAW = RAIZ / "data" / "raw"
 PROCESSED = RAIZ / "data" / "processed"
@@ -28,7 +27,9 @@ N_MUNICIPIOS = 5570
 TOLERANCIA_CONTABIL = 50  # mil reais (arredondamento do IBGE)
 LIMITE_ESTABILIDADE = 0.9
 
-# Listar colunas dos setores
+# Definir a população mínima nos rankings de peso setorial dos municípios
+PISO_POP_RANKING = 10_000
+
 SETORES = ["vab_agro", "vab_industria", "vab_servicos", "vab_adm_publica"]
 
 # Listar colunas somáveis na agregação
@@ -40,7 +41,6 @@ QUADRANTE_CONC_ALTA = "Concentrado, alta renda"
 QUADRANTE_DIV_BAIXA = "Diversificado, baixa renda"
 QUADRANTE_DIV_ALTA = "Diversificado, alta renda"
 
-# Definir o número de perfis econômicos e seus nomes
 K_PERFIS = 4
 PERFIL_AGRO = "Agropecuário"
 PERFIL_PUBLICO = "Dependente do setor público"

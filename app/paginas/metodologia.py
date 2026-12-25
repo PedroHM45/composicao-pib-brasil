@@ -1,19 +1,17 @@
 """Página 5: metodologia, definições e limites do painel."""
 import streamlit as st
 
-import dados  # noqa: F401  (ajusta o caminho de src)
-from componentes import br, cabecalho
+from componentes import cabecalho
 from dados import ANO_REF, carregar_base
+from formato import br
 from src.indicadores import gini
 
-# Exibir o título e a pergunta da página
 cabecalho("Metodologia", "Como os números foram construídos e quais são os limites?")
 
 aba_fontes, aba_def, aba_met, aba_lim = st.tabs(
     ["Fontes", "Definições", "Métodos", "Limites"]
 )
 
-# Aba 1: listar as fontes
 with aba_fontes:
     st.markdown(f"""
 | Dado | Fonte | Referência |
@@ -25,7 +23,6 @@ with aba_fontes:
 Todos os valores em reais correntes de {ANO_REF}.
 """)
 
-# Aba 2: definir os termos
 with aba_def:
     st.markdown("""
 **Economia.** Neste painel, é o *valor adicionado bruto* (VAB): o que cada setor
@@ -53,11 +50,9 @@ uma cidade real, e as medianas dos quatro setores não somam 100%. Diferente da
 média, ela não é puxada pelos poucos municípios gigantes.
 """)
 
-# Aba 3: explicar os métodos
 with aba_met:
     base = carregar_base("Município")
 
-    # Calcular o Gini de PIB, população e PIB per capita
     g_pib = gini(base["pib"].dropna().to_numpy())
     g_pop = gini(base["populacao"].dropna().to_numpy())
     g_pc = gini(base["pib_per_capita"].dropna().to_numpy())
@@ -89,7 +84,6 @@ município, grande ou pequeno: mostra onde estão os municípios.
 ser distorcida por valores extremos. Indica associação, nunca causa.
 """)
 
-# Aba 4: listar os limites
 with aba_lim:
     st.markdown(f"""
 1. **Um único ano.** O painel é um retrato de {ANO_REF}. Não mostra evolução.

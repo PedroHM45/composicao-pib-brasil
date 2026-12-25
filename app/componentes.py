@@ -4,25 +4,11 @@ import streamlit as st
 from cores import (
     AVISO, BORDA, CARTAO, OURO, TEXTO, TEXTO_CORPO, TEXTO_FRACO, TEXTO_SUAVE,
 )
-from mapa import ALTURA
+from mapa_base import ALTURA
+from src.textos import PERGUNTAS, TESE_DETALHE, TESE_FRASE
 
-# Definir a tese central do projeto (HTML simples)
-TESE = (
-    "<b>O Brasil é um país de economia desigual.</b> A riqueza se concentra em "
-    "poucos centros urbanos de serviços, enquanto um terço dos municípios "
-    "depende da administração pública, a indústria está em poucos lugares e "
-    "o agro ocupa boa parte do interior."
-)
-
-# Definir as perguntas que surgem dos dados (uma por ato)
 TITULO_PERGUNTAS = "DOS DADOS COLETADOS SURGEM ESTAS PERGUNTAS"
-PERGUNTAS = [
-    "Quão concentrada é a riqueza no território?",
-    "Quem depende da administração pública?",
-    "Como se distribuem serviços, indústria e agro?",
-]
 
-# Definir o estilo comum dos cartões
 ALTURA_CARD = ALTURA        # igualar à altura do mapa
 
 # Definir as variáveis de cor (usadas como var(--nome) em todos os cartões)
@@ -49,12 +35,6 @@ for chave, valor in SUBSTITUICOES.items():
     CSS_CARD = CSS_CARD.replace(chave, valor)
 
 
-def br(valor, casas=1):
-    """Formatar número no padrão brasileiro (vírgula decimal, ponto de milhar)."""
-    texto = f"{valor:,.{casas}f}"
-    return texto.replace(",", "§").replace(".", ",").replace("§", ".")
-
-
 def cabecalho(titulo, pergunta):
     """Exibir o título da página e a pergunta que ela responde."""
     st.title(titulo)
@@ -72,9 +52,9 @@ def mostrar_cartao(titulo, corpo, css_extra=""):
 
 def mostrar_tese():
     """Exibir a tese e as perguntas do projeto em um cartão."""
-    perguntas = "".join(f"<li>{p}</li>" for p in PERGUNTAS)
+    perguntas = "".join(f"<li>{p}</li>" for p in PERGUNTAS.values())
     corpo = (
-        f'<div class="texto">{TESE}</div>'
+        f'<div class="texto"><b>{TESE_FRASE}</b> {TESE_DETALHE}</div>'
         f'<div class="sec">{TITULO_PERGUNTAS}</div>'
         f"<ol>{perguntas}</ol>"
     )

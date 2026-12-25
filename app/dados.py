@@ -46,7 +46,6 @@ def carregar_base(nivel):
     if nivel == "Município":
         return carregar_municipios()
 
-    # Ler estados ou regiões e acrescentar o HHI
     if nivel == "Estado":
         df = pd.read_csv(PROCESSED / f"pib_uf_{ANO_REF}.csv", dtype={"uf_cod": str})
     else:
@@ -66,14 +65,12 @@ def carregar_malha(nivel):
         # Reduzir as propriedades ao código do território
         feature["properties"] = {cfg["id"]: feature["properties"][cfg["id"]]}
 
-        # Simplificar a geometria (preservando a topologia de cada polígono)
         if cfg["simplificar"]:
             geometria = shape(feature["geometry"]).simplify(
                 cfg["simplificar"], preserve_topology=True
             )
             feature["geometry"] = mapping(geometria)
 
-        # Arredondar as coordenadas
         feature["geometry"]["coordinates"] = _arredondar(
             feature["geometry"]["coordinates"], cfg["casas"]
         )

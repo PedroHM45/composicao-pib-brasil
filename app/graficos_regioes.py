@@ -3,9 +3,9 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 import dados  # noqa: F401  (ajusta o caminho de src)
-from componentes import br
-from graficos import COR_PIB, COR_POP
-from mapa import ALTURA
+from formato import br
+from graficos_concentracao import COR_PIB, COR_POP
+from mapa_base import ALTURA
 from src.visual import ORDEM_REGIOES
 
 

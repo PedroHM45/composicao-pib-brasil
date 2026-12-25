@@ -2,14 +2,10 @@
 import streamlit as st
 
 from dados import carregar_base
+from formato import br
+from src.textos import FONTES
 from src.tratamento import agregar
 
-# Definir as fontes e os avisos principais
-FONTES = [
-    "IBGE · PIB dos Municípios 2021 (SIDRA, tabela 5938)",
-    "IBGE · Estimativas de população (SIDRA, tabela 6579)",
-    "IBGE · Malhas territoriais 2021",
-]
 AVISOS = [
     "Retrato de 2021: não mostra tendência.",
     "Indústria inclui mineração, petróleo, construção e utilidades; "
@@ -30,10 +26,10 @@ def linha_brasil():
 def texto_escala():
     """Devolver o texto da escala dos dados: territórios e população."""
     brasil = linha_brasil()
-    n_mun = f"{len(carregar_base('Município')):,}".replace(",", ".")
+    n_mun = br(len(carregar_base("Município")), 0)
     n_uf = len(carregar_base("Estado"))
     n_reg = len(carregar_base("Região"))
-    pop = f"{brasil['populacao'] / 1e6:.1f}".replace(".", ",")
+    pop = br(brasil["populacao"] / 1e6, 1)
     return (
         f"{n_mun} municípios · {n_uf} estados · {n_reg} regiões · "
         f"{pop} mi de habitantes"

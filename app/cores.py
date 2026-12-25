@@ -1,16 +1,8 @@
-"""Paleta do painel: fonte única das cores de gráficos e mapas."""
+"""Paleta do painel. As cores dos setores ficam em src/visual.py (servem também ao notebook)."""
 
 # Destaques
 OURO = "#D4AF37"        # PIB, valor, números e linha de destaque
 AZUL_CLARO = "#7FB2E5"  # população e território
-
-# Setores (mesma cor em todas as páginas)
-COR_SETOR = {
-    "vab_servicos": "#F4A261",
-    "vab_industria": "#4682B4",
-    "vab_adm_publica": "#8E44AD",
-    "vab_agro": "#2E8B57",
-}
 
 # Regiões (roxo reservado à adm. pública)
 COR_REGIAO = {
@@ -36,6 +28,7 @@ AVISO = "#f0c36d"         # avisos do cartão
 
 # Fundos e linhas
 FUNDO = "#0e1117"         # fundo da página e dos mapas
+FUNDO_LEGENDA = "rgba(14,17,23,0.7)"   # FUNDO translúcido, sobre mapas e gráficos
 CARTAO = "#1b1d22"        # fundo dos cartões
 BORDA = "#2c2f36"         # separadores dos cartões
 GRADE = "#262a33"         # grade dos gráficos

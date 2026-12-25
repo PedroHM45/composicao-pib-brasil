@@ -50,14 +50,12 @@ def conferir_originais():
 
 def validar(mun, uf_sidra):
     """Validar consistência dos dados integrados."""
-    # Conferir quantidade de municípios
     if len(mun) != N_MUNICIPIOS:
         raise ValueError(f"Municípios: {len(mun)} (esperado {N_MUNICIPIOS})")
 
     # Separar colunas de participação (vazias onde há VAB negativo)
     cols_part = [c for c in mun.columns if c.startswith("part_")]
 
-    # Conferir ausentes fora das participações
     if mun.drop(columns=cols_part).isna().any().any():
         raise ValueError("Há valores ausentes na base integrada")
 
@@ -65,24 +63,25 @@ def validar(mun, uf_sidra):
     if mun.loc[~mun["vab_negativo"], cols_part].isna().any().any():
         raise ValueError("Participações ausentes sem VAB negativo")
 
-    # Avisar sobre municípios com VAB setorial negativo
     negativos = mun.loc[mun["vab_negativo"], "nome"].tolist()
     if negativos:
         logger.warning("  aviso: VAB setorial negativo em %s", negativos)
 
-    # Calcular diferenças contábeis
+    # Conferir se os estados coincidem (um vazio passaria despercebido na diferença)
     soma_uf = mun.groupby("uf_cod")["pib"].sum()
+    pib_uf = uf_sidra.set_index("cod")["pib"].dropna()
+    divergentes = set(soma_uf.index) ^ set(pib_uf.index)
+    if divergentes:
+        raise ValueError(f"Estados sem PIB em uma das fontes: {sorted(divergentes)}")
+
     testes = {
         "setores x VAB": (mun[SETORES].sum(axis=1) - mun["vab_total"]).abs().max(),
         "VAB + impostos x PIB": (
             mun["vab_total"] + mun["impostos"] - mun["pib"]
         ).abs().max(),
-        "municípios x estados": (
-            soma_uf - uf_sidra.set_index("cod")["pib"]
-        ).abs().max(),
+        "municípios x estados": (soma_uf - pib_uf).abs().max(),
     }
 
-    # Rejeitar diferenças acima da tolerância
     for nome, dif in testes.items():
         if dif > TOLERANCIA_CONTABIL:
             raise ValueError(f"Teste '{nome}' falhou: diferença {dif}")
@@ -93,20 +92,16 @@ def etapa_dados():
     """Coletar, integrar, agregar, validar e salvar os dados."""
     logger.info("1/4 Dados")
 
-    # Coletar PIB e população
     pib_mun = baixar_pib(NIVEL_MUNICIPIO)
     pib_uf = baixar_pib(NIVEL_UF)
     pop_mun = baixar_populacao(NIVEL_MUNICIPIO)
 
-    # Integrar e validar
     mun = integrar(pib_mun, pop_mun)
     validar(mun, pib_uf)
 
-    # Agregar por estado e região
     uf = agregar(mun, ["uf_cod", "uf_sigla", "uf_nome"])
     reg = agregar(mun, "regiao")
 
-    # Salvar bases finais
     mun.to_csv(arquivo_final("pib_municipios", "csv"), index=False)
     uf.to_csv(arquivo_final("pib_uf", "csv"), index=False)
     reg.to_csv(arquivo_final("pib_regioes", "csv"), index=False)
@@ -118,23 +113,19 @@ def etapa_malhas(mun):
     """Preparar e salvar as malhas territoriais."""
     logger.info("2/4 Malhas")
 
-    # Ler malhas originais
     bruta_mun = gpd.read_file(ARQ_MALHA_MUNICIPIOS)
     bruta_uf = gpd.read_file(ARQ_MALHA_UF)
 
-    # Preparar malhas
     malhas = {
         "municipios": preparar_malha_municipal(bruta_mun),
         "uf": preparar_malha_uf(bruta_uf),
         "regioes": preparar_malha_regional(bruta_uf),
     }
 
-    # Validar códigos da malha municipal contra a base
     if set(malhas["municipios"]["cod"]) != set(mun["cod"]):
         raise ValueError("Códigos da malha municipal diferem da base")
     logger.info("  ok: códigos da malha iguais aos da base")
 
-    # Salvar malhas
     for nome, gdf in malhas.items():
         gdf.to_file(arquivo_final(f"malha_{nome}", "geojson"), driver="GeoJSON")
 
@@ -143,16 +134,13 @@ def etapa_recortes(mun):
     """Montar e salvar a tabela de recortes."""
     logger.info("3/4 Recortes")
 
-    # Ler listas dos recortes
     semi = pd.read_excel(ARQ_SEMIARIDO, dtype=str)
     mato = pd.read_excel(ARQ_MATOPIBA, dtype=str)
     rm = pd.read_excel(ARQ_METROPOLES, sheet_name=0, dtype=str)
 
-    # Montar e salvar tabela de recortes
     rec = montar_recortes(mun, semi, mato, rm)
     rec.to_csv(arquivo_final("recortes", "csv"), index=False)
 
-    # Exibir contagens
     contagem = rec[["matopiba", "semiarido", "em_metropole"]].sum().to_dict()
     logger.info("  ok: %s", contagem)
 
@@ -164,7 +152,6 @@ def etapa_perfis(mun):
     # Agrupar e devolver rótulos para todos os municípios
     rotulos = agrupar(mun, k=K_PERFIS).reindex(mun.index).astype("Int64")
 
-    # Nomear os grupos pelo perfil
     nomes = nomear_grupos(mun.assign(grupo=rotulos))
     perfis = pd.DataFrame(
         {"cod": mun["cod"], "grupo": rotulos, "perfil": rotulos.map(nomes)}
@@ -178,7 +165,6 @@ def etapa_perfis(mun):
     else:
         logger.info("  ok: estabilidade com outra semente (ARI %.3f)", ari)
 
-    # Salvar perfis e exibir contagens
     perfis.to_csv(arquivo_final("perfis", "csv"), index=False)
     logger.info("  ok: %s", perfis["perfil"].value_counts().to_dict())
 
@@ -194,10 +180,8 @@ def rodar():
     # Conferir os originais antes de consultar o SIDRA
     conferir_originais()
 
-    # Criar a pasta de saída, se preciso
     PROCESSED.mkdir(parents=True, exist_ok=True)
 
-    # Executar as etapas
     mun = etapa_dados()
     etapa_malhas(mun)
     etapa_recortes(mun)

@@ -131,6 +131,6 @@ flowchart TD
 | Agregação | soma os valores e recalcula; não faz média de percentuais | `src/tratamento.py` |
 | Metrópole | recorte metropolitano com mais de 1 milhão de habitantes | `src/recortes.py` |
 | Setor dominante | o maior percentual entre os 4 | `src/indicadores.py` |
-| Rankings de dependência e estrutura | só municípios com 10 mil habitantes ou mais | `app/ranking_dependencia.py` |
+| Rankings de dependência e estrutura | só municípios com 10 mil habitantes ou mais | `app/ranking.py`, com o piso em `src/config.py` |
 | Gini e Lorenz | medem a concentração entre municípios | `src/indicadores.py` |
 | QL | peso do setor no estado ÷ peso no país | `src/indicadores.py` |

@@ -68,21 +68,84 @@ pytest
 python -m src.pipeline
 ~~~
 
-O pipeline coleta, trata e valida os dados e gera os arquivos de `data/processed/`. Ele confere antes se os arquivos originais do IBGE (malhas e recortes) estão em `data/raw/`. As planilhas de recortes ficam no repositório (são pequenas). As malhas não, por serem grandes. A lista completa está em `docs/fontes.md`.
+O pipeline coleta, trata e valida os dados e gera os arquivos de `data/processed/`. Ele confere antes se os arquivos originais do IBGE (malhas e recortes) estão em `data/raw/`. As planilhas de recortes ficam no repositório (são pequenas). As malhas não, por serem grandes. A lista completa está em [docs/fontes.md](docs/fontes.md).
+
+**5. Exportar tudo em um único JSON** (opcional)
+
+~~~powershell
+python -m src.exportar
+~~~
+
+Gera `data/export/projeto_2021.json` a partir de `data/processed/`, com os indicadores, os rankings e os dados de municípios, estados e regiões. Serve para usar os resultados fora do painel. O arquivo não se atualiza sozinho: rode o comando de novo sempre que regenerar os dados.
 
 ## Estrutura do projeto
 
 ~~~
-radar-pib-br/
+composicao-pib-brasil/
 ├── app/            painel em Streamlit (main.py e as páginas em app/paginas/)
-├── src/            coleta, tratamento, indicadores e pipeline
+├── src/            coleta, tratamento, indicadores, pipeline e exportação
 ├── data/
 │   ├── raw/        arquivos originais do IBGE (só os recortes são versionados)
-│   └── processed/  bases prontas para o painel
+│   ├── processed/  bases prontas para o painel
+│   └── export/     resultados reunidos em um JSON
 ├── notebooks/      análise exploratória (02_eda.ipynb, sem saídas: execute para gerar os gráficos)
 ├── tests/          testes automatizados (pytest)
-└── docs/           fontes e documentação
+└── docs/           fontes e fluxo da lógica do código
 ~~~
+
+Para entender como o código funciona, comece por [docs/fluxo_logica.md](docs/fluxo_logica.md): ele mostra, em diagramas, o caminho dos dados do IBGE até o painel e onde está cada regra de cálculo.
+
+## Dicionário de dados
+
+Os arquivos ficam em `data/processed/`, em CSV. **PIB, valor adicionado e impostos estão em mil reais** (em valores correntes de 2021); só o PIB per capita está em reais.
+
+**PIB × VAB.** O valor adicionado bruto (VAB) é o que os setores produzem. O PIB é o VAB mais os impostos sobre produtos. As participações por setor usam o VAB, sem impostos.
+
+### `pib_municipios_2021.csv`, `pib_uf_2021.csv` e `pib_regioes_2021.csv`
+
+Cada linha é um município, um estado ou uma região. As colunas de valores são as mesmas nos três arquivos; as de identificação mudam conforme o nível.
+
+| Coluna | Descrição | Unidade |
+|---|---|---|
+| `cod` | Código do município no IBGE (só em municípios) | texto, 7 dígitos |
+| `nome` | Nome do município com a UF, como "Campinas - SP" (só em municípios) | texto |
+| `ano` | Ano de referência (só em municípios) | ano |
+| `uf_cod`, `uf_sigla`, `uf_nome` | Código, sigla e nome do estado (em municípios e estados) | texto |
+| `regiao` | Grande região (em municípios e regiões) | texto |
+| `pib` | Produto Interno Bruto | mil reais |
+| `vab_total` | Valor adicionado bruto de todos os setores | mil reais |
+| `vab_agro` | VAB da agropecuária | mil reais |
+| `vab_industria` | VAB da indústria, com mineração, construção e utilidades | mil reais |
+| `vab_servicos` | VAB dos serviços, sem a administração pública | mil reais |
+| `vab_adm_publica` | VAB da administração, defesa, educação e saúde públicas e seguridade social | mil reais |
+| `impostos` | Impostos sobre produtos, líquidos de subsídios | mil reais |
+| `populacao` | População residente estimada | habitantes |
+| `pib_per_capita` | PIB dividido pela população | reais por habitante |
+| `vab_negativo` | Indica se algum setor tem VAB negativo | verdadeiro ou falso |
+| `part_vab_agro`, `part_vab_industria`, `part_vab_servicos`, `part_vab_adm_publica` | Participação de cada setor na soma dos quatro; vazia quando `vab_negativo` é verdadeiro | % (0 a 100) |
+
+### `perfis_2021.csv`
+
+| Coluna | Descrição | Unidade |
+|---|---|---|
+| `cod` | Código do município no IBGE | texto, 7 dígitos |
+| `grupo` | Número do grupo no K-means; é só um identificador, sem ordem | inteiro |
+| `perfil` | Nome do perfil: Agropecuário, Dependente do setor público, Industrial diversificado ou Urbano de serviços | texto |
+
+O município com VAB negativo fica sem grupo e sem perfil.
+
+### `recortes_2021.csv`
+
+| Coluna | Descrição | Unidade |
+|---|---|---|
+| `cod` | Código do município no IBGE | texto, 7 dígitos |
+| `matopiba` | Pertence ao MATOPIBA | verdadeiro ou falso |
+| `semiarido` | Pertence ao Semiárido | verdadeiro ou falso |
+| `metropole` | Nome da metrópole; separado por ";" se houver mais de uma e vazio se não houver | texto |
+| `em_metropole` | Pertence a um recorte metropolitano com mais de 1 milhão de habitantes | verdadeiro ou falso |
+| `fora` | Não pertence a nenhum dos três recortes | verdadeiro ou falso |
+
+Ao abrir os CSV, leia `cod` e `uf_cod` como texto. Os mapas (`malha_*.geojson`) usam os mesmos códigos e estão descritos em [docs/fontes.md](docs/fontes.md).
 
 ## Fontes e limites
 
@@ -91,7 +154,7 @@ Os dados vêm do IBGE:
 - **PIB dos Municípios, 2021:** [SIDRA, tabela 5938](https://sidra.ibge.gov.br/tabela/5938)
 - **Estimativas da População, 2021:** [SIDRA, tabela 6579](https://sidra.ibge.gov.br/tabela/6579)
 - **Malhas Territoriais, 2021:** limites de municípios, estados e regiões
-- Recortes territoriais: ver `docs/fontes.md`
+- Recortes territoriais: ver [docs/fontes.md](docs/fontes.md)
 
 O que a análise **não** diz:
 

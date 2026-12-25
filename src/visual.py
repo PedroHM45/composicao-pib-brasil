@@ -12,7 +12,6 @@ from src.config import (
 )
 from src.territorio import REGIOES
 
-# Mapear cada setor para o seu rótulo
 ROTULO_SETOR = {
     "vab_agro": "Agropecuária",
     "vab_industria": "Indústria",
@@ -20,21 +19,19 @@ ROTULO_SETOR = {
     "vab_adm_publica": "Adm. pública",
 }
 
-# Listar os rótulos na ordem dos setores
 NOMES_SETORES = [ROTULO_SETOR[s] for s in SETORES]
 
-# Definir cores fixas dos setores
-CORES_SETORES = {
-    ROTULO_SETOR["vab_agro"]: "#2E8B57",
-    ROTULO_SETOR["vab_industria"]: "#4682B4",
-    ROTULO_SETOR["vab_servicos"]: "#F4A261",
-    ROTULO_SETOR["vab_adm_publica"]: "#8E44AD",
+# Definir cores fixas dos setores (por coluna e por rótulo)
+COR_SETOR = {
+    "vab_agro": "#2E8B57",
+    "vab_industria": "#4682B4",
+    "vab_servicos": "#F4A261",
+    "vab_adm_publica": "#8E44AD",
 }
+CORES_SETORES = {ROTULO_SETOR[s]: COR_SETOR[s] for s in SETORES}
 
-# Definir ordem das regiões
 ORDEM_REGIOES = REGIOES
 
-# Definir ordem e cores fixas dos quadrantes
 ORDEM_QUADRANTES = [
     QUADRANTE_CONC_BAIXA,
     QUADRANTE_CONC_ALTA,
@@ -50,8 +47,8 @@ CORES_QUADRANTES = {
 
 # Definir cores fixas dos perfis (as mesmas dos setores dominantes)
 CORES_PERFIS = {
-    PERFIL_PUBLICO: "#8E44AD",
-    PERFIL_AGRO: "#2E8B57",
-    PERFIL_INDUSTRIAL: "#4682B4",
-    PERFIL_URBANO: "#F4A261",
+    PERFIL_PUBLICO: COR_SETOR["vab_adm_publica"],
+    PERFIL_AGRO: COR_SETOR["vab_agro"],
+    PERFIL_INDUSTRIAL: COR_SETOR["vab_industria"],
+    PERFIL_URBANO: COR_SETOR["vab_servicos"],
 }

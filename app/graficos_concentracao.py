@@ -1,23 +1,20 @@
-"""Gráficos Plotly do dashboard."""
+"""Gráficos da página de concentração: curva de Lorenz e mapa de bolhas."""
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 from shapely.geometry import shape
 
-import dados  # noqa: F401  (ajusta o caminho de src)
-from componentes import br
 from cores import (
-    AZUL_CLARO, CINZA_LINHA, CINZA_RESTO, DIVISA_SUAVE, OURO, SILHUETA, TEXTO,
-    TEXTO_FRACO,
+    AZUL_CLARO, CINZA_LINHA, CINZA_RESTO, DIVISA_SUAVE, FUNDO_LEGENDA, OURO, SILHUETA,
+    TEXTO, TEXTO_FRACO,
 )
 from dados import carregar_base, carregar_malha
 from estatico import garantir_malha
-from mapa import ALTURA, CENTRO, FUNDO_COR, LIMITES_MAPA, ZOOM_INICIAL, _camada_fundo
-from painel import _reais_mil
+from formato import br, pct, reais_mil
+from mapa_base import ALTURA, layout_mapa
 from src.indicadores import curva_lorenz, gini, n_para_participacao
 
-# Definir as cores dos gráficos
 COR_PIB = OURO
 COR_POP = AZUL_CLARO
 COR_IGUAL = CINZA_LINHA
@@ -98,8 +95,8 @@ def _bolhas(df, total, nome, cor, opacidade, pib_max):
     """Criar um traço de bolhas com área proporcional ao PIB."""
     tamanho = np.maximum(TAMANHO_MIN, np.sqrt(df["pib"] / pib_max) * TAMANHO_MAX)
     textos = np.column_stack([
-        [_reais_mil(v) for v in df["pib"]],
-        [br(v / total * 100, 2) + "%" for v in df["pib"]],
+        [reais_mil(v) for v in df["pib"]],
+        [pct(v / total * 100, 2) for v in df["pib"]],
     ])
     return go.Scattermap(
         lon=df["lon"], lat=df["lat"], mode="markers", name=nome,
@@ -136,14 +133,7 @@ def fig_bolhas(base):
         text="Área da bolha proporcional ao PIB", xref="paper", yref="paper",
         x=0.01, y=0.01, showarrow=False, font=dict(color=TEXTO_FRACO, size=12),
     )
-    fig.update_layout(
-        map=dict(
-            style="white-bg", center=CENTRO, zoom=ZOOM_INICIAL,
-            bounds=LIMITES_MAPA, layers=[_camada_fundo()],
-        ),
-        paper_bgcolor=FUNDO_COR, height=ALTURA,
-        margin=dict(l=0, r=0, t=0, b=0), separators=",.",
-        legend=dict(x=0.01, y=0.99, bgcolor="rgba(14,17,23,0.7)",
-                    font=dict(color=TEXTO)),
-    )
+    fig.update_layout(layout_mapa(
+        legend=dict(x=0.01, y=0.99, bgcolor=FUNDO_LEGENDA, font=dict(color=TEXTO)),
+    ))
     return fig

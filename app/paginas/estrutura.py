@@ -1,11 +1,14 @@
 """Página 4: estrutura produtiva (ato 3)."""
 import streamlit as st
 
-from componentes import br, mostrar_cartao
+from componentes import mostrar_cartao
+from formato import br
 from graficos_estrutura import (
-    NOMES, SETORES, fig_ql, fig_valor_territorio, mapa_setor, resumo_setores,
+    SETORES_POR_PESO, fig_ql, fig_valor_territorio, mapa_setor, resumo_setores,
 )
-from ranking_estrutura import mostrar_ranking_estrutura
+from ranking import escolher_nivel, mostrar_ranking_setor
+from src.textos import PERGUNTAS
+from src.visual import ROTULO_SETOR
 
 # Definir o estilo dos números em destaque (compacto para caber no card)
 CSS_LEITURA = """
@@ -16,23 +19,17 @@ CSS_LEITURA = """
 </style>
 """
 
-# Definir as opções do seletor de gráfico
 OPCOES = ["Valor × território", "Mapa do setor", "Especialização por estado"]
 
-# Escolher gráfico, setor e nível do ranking (sidebar)
 grafico = st.sidebar.radio("Gráfico", OPCOES)
-setor = st.sidebar.radio("Setor", SETORES, format_func=NOMES.get)
-rotulo = st.sidebar.radio("Ranking", ["Municípios", "Estados"])
-nivel_ranking = {"Municípios": "Município", "Estados": "Estado"}[rotulo]
+setor = st.sidebar.radio("Setor", SETORES_POR_PESO, format_func=ROTULO_SETOR.get)
+nivel_ranking = escolher_nivel()
 
-# Calcular os números da leitura
 nacional, mediana, dominante = resumo_setores()
 terciario = nacional["vab_servicos"] + nacional["vab_adm_publica"]
 
-# Dividir a página em três colunas
 col_leitura, col_grafico, col_ranking = st.columns([1, 2.4, 1.3])
 
-# Coluna 2: exibir o gráfico escolhido
 with col_grafico:
     if grafico == OPCOES[0]:
         st.plotly_chart(fig_valor_territorio(), width="stretch", key="valor_territorio")
@@ -41,10 +38,9 @@ with col_grafico:
     else:
         st.plotly_chart(fig_ql(setor), width="stretch", key=f"ql_{setor}")
 
-# Coluna 1: exibir a pergunta, os números e a leitura
 with col_leitura:
     corpo = (
-        '<div class="texto">Como se distribuem serviços, indústria e agro?</div>'
+        f'<div class="texto">{PERGUNTAS["estrutura"]}</div>'
         f'<div class="num">{br(nacional["vab_servicos"], 1)}%</div>'
         '<div class="rot">da economia do país é de serviços</div>'
         f'<div class="peq">{br(terciario, 1)}% somando a adm. pública</div>'
@@ -62,6 +58,8 @@ with col_leitura:
     )
     mostrar_cartao("Estrutura", corpo, CSS_LEITURA)
 
-# Coluna 3: exibir o ranking do setor escolhido
 with col_ranking:
-    mostrar_ranking_estrutura(nivel_ranking, setor)
+    mostrar_ranking_setor(
+        nivel_ranking, setor, "Maior peso",
+        f"Maior peso de {ROTULO_SETOR[setor].lower()} na economia.",
+    )

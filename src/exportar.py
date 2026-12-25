@@ -4,18 +4,24 @@ import json
 import pandas as pd
 
 from src.base import carregar_municipios
-from src.config import ANO_REF, PROCESSED, RAIZ, SETORES, arquivo_final
+from src.config import (
+    ANO_REF,
+    PISO_POP_RANKING,
+    PROCESSED,
+    RAIZ,
+    SETORES,
+    arquivo_final,
+)
 from src.indicadores import (
     composicao_nacional,
     curva_lorenz,
     gini,
     n_para_participacao,
 )
+from src.textos import FONTES, PERGUNTAS, TESE_DETALHE, TESE_FRASE
 
 SAIDA = RAIZ / "data" / "export" / f"projeto_{ANO_REF}.json"
-PISO_POP = 10_000   # população mínima nos rankings de municípios (mesma do painel)
 
-# Mapear o nome de cada setor no JSON
 CHAVES = {s: s.removeprefix("vab_") for s in SETORES}
 
 
@@ -47,7 +53,7 @@ def _ranking(df, coluna, codigo, n=10):
 def _rankings(df, codigo):
     """Montar os rankings de PIB e de peso de cada setor."""
     saida = {"pib": _ranking(df, "pib", codigo)}
-    base = df[df["populacao"] >= PISO_POP] if codigo == "cod" else df
+    base = df[df["populacao"] >= PISO_POP_RANKING] if codigo == "cod" else df
     for s in SETORES:
         saida[CHAVES[s]] = _ranking(base, f"part_{s}", codigo)
     return saida
@@ -67,31 +73,17 @@ def montar():
     uf = pd.read_csv(arquivo_final("pib_uf", "csv"), dtype={"uf_cod": str})
     reg = pd.read_csv(PROCESSED / f"pib_regioes_{ANO_REF}.csv")
 
-    # Calcular a composição do país
     composicao = composicao_nacional(mun) * 100
 
     return {
         "projeto": {
             "titulo": f"Composição do PIB brasileiro - {ANO_REF}",
             "ano": int(ANO_REF),
-            "fontes": [
-                "IBGE · PIB dos Municípios (SIDRA, tabela 5938)",
-                "IBGE · Estimativas de população (SIDRA, tabela 6579)",
-                "IBGE · Malhas territoriais",
-            ],
+            "fontes": FONTES,
         },
         "estudos": {
-            "tese": (
-                "O Brasil é um país de economia desigual. A riqueza se concentra em "
-                "poucos centros urbanos de serviços, enquanto um terço dos municípios "
-                "depende da administração pública, a indústria está em poucos lugares "
-                "e o agro ocupa boa parte do interior."
-            ),
-            "perguntas": [
-                "Quão concentrada é a riqueza no território?",
-                "Quem depende da administração pública?",
-                "Como se distribuem serviços, indústria e agro?",
-            ],
+            "tese": f"{TESE_FRASE} {TESE_DETALHE}",
+            "perguntas": list(PERGUNTAS.values()),
             "limites": [
                 "Retrato de um único ano: não mostra tendência.",
                 "O PIB municipal é uma estimativa do IBGE.",

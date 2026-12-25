@@ -5,12 +5,11 @@ import dados  # noqa: F401  (ajusta o caminho de src)
 import streamlit as st
 
 from componentes import CSS_CARD
-from src.config import ANO_REF, SETORES
-from src.visual import CORES_SETORES, NOMES_SETORES
+from formato import pct, reais, reais_mil
+from src.config import ANO_REF
+from src.visual import COR_SETOR, ROTULO_SETOR
 
-# Definir a ordem dos setores no cartão e seus nomes
 ORDEM_CARD = ["vab_servicos", "vab_adm_publica", "vab_agro", "vab_industria"]
-NOME = dict(zip(SETORES, NOMES_SETORES))
 PARTES = [f"part_{s}" for s in ORDEM_CARD]
 
 # Definir o estilo interno do cartão de composição
@@ -36,36 +35,16 @@ CSS = """
 """
 
 
-def _pct(valor):
-    """Formatar percentual com vírgula."""
-    return f"{valor:.1f}".replace(".", ",") + "%"
-
-
-def _reais_mil(valor_mil):
-    """Abreviar um valor em mil reais (tri, bi, mi)."""
-    reais = valor_mil * 1000
-    for limite, sufixo in [(1e12, "tri"), (1e9, "bi"), (1e6, "mi")]:
-        if reais >= limite:
-            return f"R$ {reais / limite:.1f}".replace(".", ",") + f" {sufixo}"
-    return f"R$ {reais:,.0f}".replace(",", ".")
-
-
-def _reais(valor):
-    """Formatar reais com ponto de milhar."""
-    return f"R$ {valor:,.0f}".replace(",", ".")
-
-
 def _html_composicao(linha):
     """Montar a barra e a legenda de composição do VAB."""
     segmentos, itens = "", ""
     for setor in ORDEM_CARD:
-        nome = NOME[setor]
-        cor = CORES_SETORES[nome]
+        nome, cor = ROTULO_SETOR[setor], COR_SETOR[setor]
         valor = linha[f"part_{setor}"]
         segmentos += f'<span style="width:{valor}%;background:{cor}"></span>'
         itens += (
             f'<div class="item"><span class="ponto" style="background:{cor}"></span>'
-            f'<span class="nome-setor">{nome}</span><span class="valor">{_pct(valor)}</span></div>'
+            f'<span class="nome-setor">{nome}</span><span class="valor">{pct(valor)}</span></div>'
         )
     return f'<div class="barra">{segmentos}</div><div class="legenda">{itens}</div>'
 
@@ -81,7 +60,6 @@ def _html_cartao(titulo, linha, rodape=None):
     else:
         miolo = _html_composicao(linha)
 
-    # Adicionar o rodapé (HTML pronto) dentro do cartão
     fim = f'<hr><div class="rodape">{rodape}</div>' if rodape else ""
 
     return (
@@ -90,8 +68,8 @@ def _html_cartao(titulo, linha, rodape=None):
         '<div class="topo"><span class="rotulo">COMPOSIÇÃO DO PIB</span>'
         f'<span class="fonte">IBGE {ANO_REF}</span></div>'
         f"{miolo}<hr>"
-        f'<div class="linha"><span>PIB total</span><strong>{_reais_mil(linha["pib"])}</strong></div>'
-        f'<div class="linha"><span>PIB per capita</span><strong>{_reais(linha["pib_per_capita"])}</strong></div>'
+        f'<div class="linha"><span>PIB total</span><strong>{reais_mil(linha["pib"])}</strong></div>'
+        f'<div class="linha"><span>PIB per capita</span><strong>{reais(linha["pib_per_capita"])}</strong></div>'
         f"{fim}</div>"
     )
 
