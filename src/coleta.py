@@ -22,18 +22,19 @@ VARIAVEIS = {
 TABELA_POP = "6579"
 VAR_POP = "9324"
 
+NIVEL_BRASIL = "1"
 NIVEL_REGIAO = "2"
 NIVEL_UF = "3"
 NIVEL_MUNICIPIO = "6"
 
-TAMANHO_CODIGO = {NIVEL_REGIAO: 1, NIVEL_UF: 2, NIVEL_MUNICIPIO: 7}
+TAMANHO_CODIGO = {NIVEL_BRASIL: 1, NIVEL_REGIAO: 1, NIVEL_UF: 2, NIVEL_MUNICIPIO: 7}
 
 # Definir símbolos do SIDRA: zero absoluto e valores indisponíveis
 SIMBOLO_ZERO = "-"
 SIMBOLOS_AUSENTES = ["..", "...", "X"]
 
 
-def _consultar(tabela, nivel, variaveis, periodo):
+def consultar(tabela, nivel, variaveis, periodo):
     """Consultar o SIDRA e devolver os dados sem a linha de cabeçalho."""
     bruto = sidrapy.get_table(
         table_code=tabela,
@@ -54,7 +55,7 @@ def _validar_codigos(codigos, nivel):
         raise ValueError(f"Códigos fora do formato esperado para o nível {nivel}")
 
 
-def _converter(valores):
+def converter(valores):
     """Converter valores do SIDRA em números, tratando os símbolos."""
     # Trocar símbolos de indisponível por vazio e o zero absoluto por "0"
     v = valores.where(~valores.isin(SIMBOLOS_AUSENTES)).replace(SIMBOLO_ZERO, "0")
@@ -72,11 +73,11 @@ def _alertar_ausentes(serie):
 
 def baixar_pib(nivel, periodo=ANO_REF):
     """Baixar PIB e componentes em formato largo."""
-    df = _consultar(TABELA, nivel, ",".join(VARIAVEIS), periodo)
+    df = consultar(TABELA, nivel, ",".join(VARIAVEIS), periodo)
     df = df[["D1C", "D1N", "D2C", "D3C", "V"]]
     df.columns = ["cod", "nome", "ano", "var_cod", "valor"]
     _validar_codigos(df["cod"], nivel)
-    df["valor"] = _converter(df["valor"])
+    df["valor"] = converter(df["valor"])
     _alertar_ausentes(df["valor"])
 
     df["variavel"] = df["var_cod"].map(VARIAVEIS)
@@ -93,11 +94,11 @@ def baixar_pib(nivel, periodo=ANO_REF):
 
 def baixar_populacao(nivel, periodo=ANO_REF):
     """Baixar população residente estimada."""
-    df = _consultar(TABELA_POP, nivel, VAR_POP, periodo)
+    df = consultar(TABELA_POP, nivel, VAR_POP, periodo)
     df = df[["D1C", "V"]]
     df.columns = ["cod", "populacao"]
     _validar_codigos(df["cod"], nivel)
-    df["populacao"] = _converter(df["populacao"])
+    df["populacao"] = converter(df["populacao"])
     _alertar_ausentes(df["populacao"])
 
     return df.reset_index(drop=True)

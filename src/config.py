@@ -14,6 +14,10 @@ ARQ_MALHA_UF = RAW / "malha" / "BR_UF_2021.zip"
 ARQ_SEMIARIDO = RAW / "recortes" / "lista_municipios_Semiarido_2021.xls"
 ARQ_MATOPIBA = RAW / "recortes" / "MATOPIBA_2021.xls"
 ARQ_METROPOLES = RAW / "recortes" / "Composicao_RMs_RIDEs_AglomUrbanas_2021_v2.xls"
+# Definir os arquivos brutos da série anual (gravados por src/serie.py)
+ARQ_SERIE = RAW / "sidra" / "serie_5938.csv"
+ARQ_ORIGEM = RAW / "sidra" / "origem.json"
+
 ORIGINAIS = [
     ARQ_MALHA_MUNICIPIOS,
     ARQ_MALHA_UF,
@@ -21,6 +25,13 @@ ORIGINAIS = [
     ARQ_MATOPIBA,
     ARQ_METROPOLES,
 ]
+
+# Definir o período da série (2002 é o primeiro ano da tabela)
+ANO_INICIAL = "2002"
+
+# Definir as pastas dos pacotes entregues ao site
+ENTREGA = RAIZ / "entrega" / "peso-administracao-publica"
+ENTREGA_COMPOSICAO = RAIZ / "entrega" / "composicao-pib-municipios"
 
 # Definir parâmetros de validação do pipeline
 N_MUNICIPIOS = 5570

@@ -3,15 +3,15 @@ numpy==2.5.4
 pandas==3.0.6
 sidrapy==0.1.4
 xlrd==2.0.2            # ler planilhas .xls dos recortes
+openpyxl==3.1.5        # ler a projeção da população (.xlsx)
+xlsxwriter==3.3.7      # gravar a planilha de exploração
 
 # Geoespacial
 geopandas==1.2.0
-shapely==2.2.0         # simplificar divisas e posicionar rótulos no mapa
+shapely==2.2.0         # simplificar as divisas das malhas
 
 # Análise
 scikit-learn==1.9.1
 
-# Visualização e app
+# Visualização (notebook)
 plotly==7.1.0
-streamlit==1.65.0
-orjson==3.13.0         # acelerar a conversão da figura em JSON

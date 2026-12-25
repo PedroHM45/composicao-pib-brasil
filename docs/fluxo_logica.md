@@ -1,11 +1,13 @@
 # Fluxo da lógica do código
 
-O projeto tem duas partes, que rodam separadas e trocam dados pelos arquivos de `data/processed/`:
+O projeto tem quatro comandos principais, que rodam separados:
 
-- **Pipeline** (`src/`): roda sob demanda, busca e trata os dados do IBGE e grava os arquivos.
-- **Painel** (`app/`): lê os arquivos prontos e desenha as páginas. Não consulta o SIDRA.
+- **Pipeline** (`src/pipeline.py`): busca e trata os dados municipais e grava os arquivos de `data/processed/`.
+- **Estudo** (`src/estudo.py`): calcula o peso da administração pública por estado e grava o `dados.json` do pacote `peso-administracao-publica`.
+- **Composição** (`src/composicao.py`): reúne cinco insights sobre os quatro setores e grava os dados e o zip do pacote `composicao-pib-municipios`. Usa o histórico, os recortes e as contas de `src/insights.py`.
+- **Histórico** (`src/historico.py`): coleta e trata os municípios de 2002 a 2021, para os insights, a composição e a exploração. Usa as funções de tratamento do pipeline e não altera os arquivos dele.
 
-Os cálculos ficam em `src/` (sobretudo em `src/indicadores.py`), e o painel os importa. O contrário não acontece: `src/` nunca importa de `app/`.
+A **planilha** (`src/planilha.py`) reúne os arquivos do pipeline e do histórico em um Excel, sem consultar o IBGE. Os **insights** (`src/insights.py`) leem o histórico, os recortes e a lista de casos a conferir e mostram as tabelas de [insights.md](insights.md), sem gravar nada.
 
 ## 1. Visão geral
 
@@ -14,8 +16,12 @@ flowchart LR
     A["SIDRA<br/>PIB e população"] --> P
     B["data/raw<br/>malhas e planilhas de recortes"] --> P
     P["Pipeline<br/>python -m src.pipeline"] --> D["data/processed<br/>CSV e GeoJSON"]
-    D --> S["Painel Streamlit<br/>streamlit run app/main.py"]
-    S --> U(["Usuário"])
+    D --> E["Estudo<br/>python -m src.estudo"]
+    T["SIDRA<br/>série de 2002 a 2021"] --> R["data/raw/sidra<br/>série e origem"]
+    R --> E
+    E --> J["entrega/<br/>dados.json"]
+    J --> W(["Site Um olhar<br/>sobre o Brasil"])
+    D --> N["Notebook e exportação<br/>análise municipal"]
 ```
 
 ## 2. Pipeline (`src/pipeline.py`)
@@ -60,69 +66,26 @@ flowchart LR
     H -- não --> W["Só avisa,<br/>não interrompe"]
 ```
 
-## 3. Carga dos dados no painel
+## 3. Estudo (`src/estudo.py`)
 
 ```mermaid
 flowchart TD
-    N{"carregar_base(nível)"}
-    N -- Município --> M["base.py<br/>une PIB + recortes + perfis"]
-    M --> Q["acrescenta HHI e quadrante"]
-    N -- "Estado ou Região" --> E["lê o CSV agregado<br/>e acrescenta HHI"]
-    Q --> K["cache do Streamlit"]
-    E --> K
-
-    G["carregar_malha(nível)"] --> S["mantém só o código,<br/>simplifica e arredonda"]
-    S --> H["garantir_malha grava em app/static<br/>se faltar ou estiver velha"]
-    H --> URL["o mapa busca a geometria por URL,<br/>e a figura fica leve"]
+    I(["python -m src.estudo"]) --> C{"Usou a opção --coletar?"}
+    C -- sim --> M{"A base municipal é igual<br/>à publicada no SIDRA?"}
+    M -- não --> E1["Para com ValueError"]
+    M -- sim --> B["serie.coletar<br/>grava a série e a origem"]
+    B --> L
+    C -- não --> L["serie.ler_serie<br/>uma linha por território e ano,<br/>com o peso em %"]
+    L --> V{"validar_serie<br/>todos os anos, somas batem e<br/>peso igual ao oficial?"}
+    V -- não --> E2["Para com ValueError"]
+    V -- sim --> P["municipios_publicos<br/>% de municípios em que<br/>o setor é o maior"]
+    P --> J["montar<br/>duas medidas no formato do site"]
+    J --> F{"conferir_formato<br/>campos, siglas e tamanhos<br/>corretos?"}
+    F -- não --> E3["Para com ValueError"]
+    F -- sim --> S[("dados.json")]
 ```
 
-## 4. Navegação
-
-`app/main.py` configura a página e executa a escolhida no menu.
-
-```mermaid
-flowchart TD
-    M["main.py"] --> P1["Explorar<br/>(padrão)"]
-    M --> P2["Concentração"]
-    M --> P3["Dependência"]
-    M --> P4["Estrutura produtiva"]
-    M --> P5["Metodologia"]
-
-    P2 --> G2["Lorenz, mapa de bolhas<br/>ou regiões"]
-    P3 --> G3["Mapa em faixas, região x porte<br/>ou dependência x renda"]
-    P4 --> G4["Valor x território, mapa do setor<br/>ou QL por estado"]
-    P5 --> G5["Abas: fontes, definições,<br/>métodos e limites"]
-```
-
-Concentração, Dependência e Estrutura seguem o mesmo desenho:
-
-```mermaid
-flowchart LR
-    A["Barra lateral<br/>gráfico, ranking, setor"] --> B["carregar_base"]
-    B --> C["Coluna 1<br/>números e leitura"]
-    B --> D["Coluna 2<br/>gráfico escolhido"]
-    B --> E["Coluna 3<br/>ranking top 10"]
-```
-
-Cada mudança na barra lateral faz o Streamlit executar a página de novo. O cache evita refazer a leitura dos dados e os mapas.
-
-## 5. Página Explorar
-
-```mermaid
-flowchart TD
-    A["Escolhe o nível:<br/>Município, Estado ou Região"] --> B["mapa_pronto<br/>colorido pelo setor dominante"]
-    B --> C{"Há nome na busca?"}
-    C -- sim --> T["Seleciona o território buscado"]
-    C -- não --> D{"Clicou no mapa?"}
-    D -- sim --> U["Seleciona o território clicado"]
-    D -- não --> BR["linha_brasil<br/>soma todos os municípios"]
-    T --> P["mostrar_painel<br/>composição, PIB e PIB per capita"]
-    U --> P
-    BR --> P
-    CL["Um novo clique no mapa"] -. limpa a busca .-> C
-```
-
-## 6. Regras que explicam os números
+## 4. Regras que explicam os números
 
 | Regra | Como funciona | Onde |
 |---|---|---|
@@ -131,6 +94,8 @@ flowchart TD
 | Agregação | soma os valores e recalcula; não faz média de percentuais | `src/tratamento.py` |
 | Metrópole | recorte metropolitano com mais de 1 milhão de habitantes | `src/recortes.py` |
 | Setor dominante | o maior percentual entre os 4 | `src/indicadores.py` |
-| Rankings de dependência e estrutura | só municípios com 10 mil habitantes ou mais | `app/ranking.py`, com o piso em `src/config.py` |
+| Peso da administração pública | valor da administração pública ÷ valor total, com os totais oficiais | `src/serie.py` |
+| Municípios em que o setor é o maior | contagem por estado, sem o município com VAB negativo | `src/estudo.py` |
+| Rankings de peso setorial | só municípios com 10 mil habitantes ou mais | `src/exportar.py`, com o piso em `src/config.py` |
 | Gini e Lorenz | medem a concentração entre municípios | `src/indicadores.py` |
 | QL | peso do setor no estado ÷ peso no país | `src/indicadores.py` |

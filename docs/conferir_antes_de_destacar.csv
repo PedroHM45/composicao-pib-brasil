@@ -1,0 +1,626 @@
+﻿cod,municipio,ano,setor,motivo
+2901700,Antônio Cardoso - BA,2003,serviços,oscilação inconclusiva
+3503505,Areias - SP,2003,indústria,oscilação inconclusiva
+2903607,Biritinga - BA,2003,indústria,oscilação inconclusiva
+4304713,Caraá - RS,2003,agropecuária,oscilação inconclusiva
+5206404,Crixás - GO,2003,indústria,oscilação inconclusiva
+4206207,Gravatal - SC,2003,serviços,oscilação inconclusiva
+2703700,Jaramataia - AL,2003,agropecuária,oscilação parcial
+2905305,Cafarnaum - BA,2004,agropecuária,oscilação inconclusiva
+1301159,Careiro da Várzea - AM,2004,agropecuária,oscilação inconclusiva
+1715259,Novo Jardim - TO,2004,agropecuária,oscilação parcial
+1600154,Pedra Branca do Amapari - AP,2004,indústria,oscilação inconclusiva
+1716604,Peixe - TO,2004,indústria,oscilação provável
+5103700,Feliz Natal - MT,2005,indústria,oscilação inconclusiva
+3202801,Itapemirim - ES,2005,indústria,oscilação provável
+3203130,João Neiva - ES,2005,indústria,oscilação inconclusiva
+2927705,Santa Cruz Cabrália - BA,2005,agropecuária,oscilação parcial
+2411601,São Bento do Norte - RN,2005,indústria,oscilação inconclusiva
+4203154,Calmon - SC,2006,indústria,oscilação inconclusiva
+2917904,Jandaíra - BA,2006,agropecuária,oscilação parcial
+3148608,Peçanha - MG,2006,agropecuária,oscilação parcial
+2927705,Santa Cruz Cabrália - BA,2006,agropecuária,oscilação inconclusiva
+2929701,Sátiro Dias - BA,2006,indústria,oscilação inconclusiva
+2929354,São José da Vitória - BA,2006,indústria,oscilação inconclusiva
+3132602,Itamarati de Minas - MG,2007,indústria,oscilação provável
+3144359,Naque - MG,2007,agropecuária,oscilação inconclusiva
+3149952,Periquito - MG,2007,agropecuária,oscilação parcial
+2929206,São Francisco do Conde - BA,2007,indústria,oscilação provável
+3103801,Arapuá - MG,2008,agropecuária,oscilação parcial
+2101251,Bacabeira - MA,2008,indústria,oscilação provável
+2905404,Cairu - BA,2008,indústria,oscilação provável
+1502152,Canaã dos Carajás - PA,2008,indústria,oscilação provável
+3301801,Engenheiro Paulo de Frontin - RJ,2008,indústria,oscilação parcial
+3133709,Itatiaiuçu - MG,2008,indústria,oscilação provável
+3203205,Linhares - ES,2008,indústria,oscilação provável
+5214861,Nova Glória - GO,2008,indústria,oscilação inconclusiva
+1505304,Oriximiná - PA,2008,indústria,oscilação inconclusiva
+3149952,Periquito - MG,2008,agropecuária,oscilação parcial
+2101251,Bacabeira - MA,2009,indústria,oscilação provável
+2402501,Carnaubais - RN,2009,indústria,oscilação provável
+4205159,Doutor Pedrinho - SC,2009,agropecuária,oscilação parcial
+2104057,Estreito - MA,2009,indústria,oscilação provável
+3202207,Fundão - ES,2009,indústria,oscilação inconclusiva
+1712702,Mateiros - TO,2009,agropecuária,oscilação inconclusiva
+4116604,Nova América da Colina - PR,2009,indústria,oscilação provável
+5214804,Nova Aurora - GO,2009,indústria,oscilação provável
+1600154,Pedra Branca do Amapari - AP,2009,indústria,oscilação provável
+3160900,São Brás do Suaçuí - MG,2009,indústria,oscilação provável
+5105507,Vila Bela da Santíssima Trindade - MT,2009,indústria,oscilação inconclusiva
+3103108,Antônio Prado de Minas - MG,2010,indústria,oscilação provável
+3107208,Bocaina de Minas - MG,2010,indústria,oscilação provável
+4304358,Candiota - RS,2010,indústria,oscilação provável
+5205513,Cocalzinho de Goiás - GO,2010,indústria,oscilação inconclusiva
+3142254,Miravânia - MG,2010,serviços,oscilação inconclusiva
+2705606,Novo Lino - AL,2010,indústria,oscilação provável
+5200050,Abadia de Goiás - GO,2011,serviços,a revisão do IBGE afastou o ano dos vizinhos
+5101407,Aripuanã - MT,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5203203,Barro Alto - GO,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3507209,Borá - SP,2011,indústria,oscilação inconclusiva
+5204854,Campo Limpo de Goiás - GO,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3509908,Cananéia - SP,2011,indústria,oscilação provável
+5205455,Cezarina - GO,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5205513,Cocalzinho de Goiás - GO,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5206800,Damolândia - GO,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5206909,Davinópolis - GO,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5208301,Divinópolis de Goiás - GO,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3514304,Dourado - SP,2011,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3127008,Fronteira - MG,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3516507,Gabriel Monteiro - SP,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5104500,Indiavaí - MT,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2607802,Itaquitinga - PE,2011,indústria,oscilação provável
+3136108,Joanésia - MG,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2407609,Messias Targino - RN,2011,serviços,a revisão do IBGE afastou o ano dos vizinhos
+1716208,Paranã - TO,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2410009,Pilões - RN,2011,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3539103,Pirapora do Bom Jesus - SP,2011,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2930774,Sobradinho - BA,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4215752,São Bernardino - SC,2011,indústria,oscilação vizinhos distorcidos
+2929206,São Francisco do Conde - BA,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3162948,São José da Barra - MG,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+1721307,Tupiratins - TO,2011,agropecuária,oscilação parcial
+2933257,Vereda - BA,2011,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2100204,Alcântara - MA,2012,indústria,oscilação provável
+1100379,Alto Alegre dos Parecis - RO,2012,agropecuária,a revisão do IBGE afastou o ano dos vizinhos
+4201653,Arvoredo - SC,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2301950,Barreira - CE,2012,indústria,oscilação inconclusiva
+2905701,Camaçari - BA,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4304358,Candiota - RS,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+1502202,Capanema - PA,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5205307,Cavalcante - GO,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3118809,Coração de Jesus - MG,2012,agropecuária,oscilação parcial
+3513504,Cubatão - SP,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+1503044,Floresta do Araguaia - PA,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2104305,Godofredo Viana - MA,2012,indústria,oscilação provável
+2404507,Guamaré - RN,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5104500,Indiavaí - MT,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2703304,Inhapi - AL,2012,indústria,oscilação provável
+1503457,Ipixuna do Pará - PA,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4207858,Irati - SC,2012,serviços,oscilação vizinhos distorcidos
+3525201,Jarinu - SP,2012,serviços,a revisão do IBGE afastou o ano dos vizinhos
+5105002,Jauru - MT,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3143203,Monte Santo de Minas - MG,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4211454,Nova Itaberaba - SC,2012,indústria,oscilação vizinhos distorcidos
+5106232,Nova Olímpia - MT,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+1505304,Oriximiná - PA,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2924009,Paulo Afonso - BA,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2706802,Piaçabuçu - AL,2012,agropecuária,a revisão do IBGE afastou o ano dos vizinhos
+4119954,Pontal do Paraná - PR,2012,indústria,oscilação provável
+4214904,Rio Fortuna - SC,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+1507755,Sapucaia - PA,2012,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2930774,Sobradinho - BA,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2929206,São Francisco do Conde - BA,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2929206,São Francisco do Conde - BA,2012,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3162948,São José da Barra - MG,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4216800,São José do Cerrito - SC,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3162658,São João do Pacuí - MG,2012,agropecuária,oscilação parcial
+3168200,Tapiraí - MG,2012,agropecuária,oscilação parcial
+1507979,Terra Santa - PA,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3170503,Urucânia - MG,2012,indústria,oscilação provável
+2933257,Vereda - BA,2012,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4300901,Aratiba - RS,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2401206,Arez - RN,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3503703,Ariranha - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+4201802,Atalanta - SC,2013,serviços,oscilação inconclusiva
+3505005,Barão de Antonina - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2401651,Bodó - RN,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3507308,Boracéia - SP,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3508108,Buritama - SP,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3508207,Buritizal - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3508405,Cabreúva - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3509957,Canas - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+4304358,Candiota - RS,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2701902,Chã Preta - AL,2013,agropecuária,oscilação inconclusiva
+3512407,Cordeirópolis - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3512704,Corumbataí - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3513306,Cruzália - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3513504,Cubatão - SP,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4107108,Diamante do Norte - PR,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2910057,Dias d'Ávila - BA,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4306957,Entre Rios do Sul - RS,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2104057,Estreito - MA,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3516101,Florínea - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2404507,Guamaré - RN,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3519105,Iacanga - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3520103,Igarapava - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2703601,Japaratinga - AL,2013,agropecuária,a revisão do IBGE afastou o ano dos vizinhos
+3525201,Jarinu - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2918456,Jucuruçu - BA,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3527306,Louveira - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3528007,Macatuba - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+1504208,Marabá - PA,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2920601,Maragogipe - BA,2013,indústria,oscilação provável
+3532157,Nantes - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3532207,Narandiba - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+1505437,Ourilândia do Norte - PA,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5215405,Ouro Verde de Goiás - GO,2013,agropecuária,oscilação inconclusiva
+1718402,Presidente Kennedy - TO,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+4120903,Quedas do Iguaçu - PR,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3542602,Registro - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+4122909,Salto do Itararé - PR,2013,agropecuária,a revisão do IBGE afastou o ano dos vizinhos
+4126272,Saudade do Iguaçu - PR,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3552304,Sud Mennucci - SP,2013,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2929206,São Francisco do Conde - BA,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3555356,Ubarana - SP,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2933257,Vereda - BA,2013,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2400703,Alto do Rodrigues - RN,2014,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4201802,Atalanta - SC,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2401453,Baraúna - RN,2014,indústria,oscilação inconclusiva
+3505104,Barbosa - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3505005,Barão de Antonina - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+4202578,Bom Jesus do Oeste - SC,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3108800,Braúnas - MG,2014,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3508207,Buritizal - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3508405,Cabreúva - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+5204250,Cachoeira Dourada - GO,2014,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3509957,Canas - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+4104600,Capitão Leônidas Marques - PR,2014,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5205307,Cavalcante - GO,2014,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3512407,Cordeirópolis - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3512704,Corumbataí - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3513306,Cruzália - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+5206909,Davinópolis - GO,2014,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3514304,Dourado - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+4306957,Entre Rios do Sul - RS,2014,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3516101,Florínea - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3519105,Iacanga - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3520103,Igarapava - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3130705,Indianópolis - MG,2014,agropecuária,oscilação inconclusiva
+3302106,Itaocara - RJ,2014,serviços,oscilação inconclusiva
+2703502,Jacuípe - AL,2014,agropecuária,oscilação inconclusiva
+3525201,Jarinu - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+1712157,Lavandeira - TO,2014,agropecuária,a revisão do IBGE afastou o ano dos vizinhos
+1712157,Lavandeira - TO,2014,indústria,a revisão do IBGE afastou o ano dos vizinhos
+1712157,Lavandeira - TO,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3527306,Louveira - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+4114401,Mangueirinha - PR,2014,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2921708,Morro do Chapéu - BA,2014,indústria,oscilação provável
+5106000,Nortelândia - MT,2014,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4212056,Palmeira - SC,2014,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4120804,Quatro Barras - PR,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3541802,Queiroz - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3542602,Registro - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3553658,Taquaral - SP,2014,serviços,a revisão do IBGE afastou o ano dos vizinhos
+4218855,União do Oeste - SC,2014,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4200556,Águas Frias - SC,2014,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3500105,Adamantina - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3500303,Aguaí - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+1500503,Almeirim - PA,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3501905,Amparo - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3502101,Andradina - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3502200,Angatuba - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3507506,Botucatu - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4202859,Braço do Trombudo - SC,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3509007,Caieiras - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3510153,Canitar - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3510401,Capivari - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3118205,Conquista - MG,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3512407,Cordeirópolis - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3512506,Coroados - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3557303,Estiva Gerbi - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3124807,Estrela do Sul - MG,2015,agropecuária,oscilação parcial
+3516408,Franco da Rocha - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3516507,Gabriel Monteiro - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3518404,Guaratinguetá - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3517406,Guaíra - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3519105,Iacanga - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3302106,Itaocara - RJ,2015,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3522208,Itapecerica da Serra - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3521804,Itaí - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3524501,Jaci - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4209458,Lajeado Grande - SC,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2205607,Landri Sales - PI,2015,agropecuária,oscilação inconclusiva
+3527108,Lins - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5213087,Minaçu - GO,2015,indústria,oscilação inconclusiva
+2509503,Montadas - PB,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2804300,Muribeca - SE,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4212254,Passo de Torres - SC,2015,serviços,a revisão do IBGE afastou o ano dos vizinhos
+4212304,Paulo Lopes - SC,2015,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3151206,Pirapora - MG,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3539103,Pirapora do Bom Jesus - SP,2015,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3540705,Porto Ferreira - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3543253,Ribeirão Grande - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos; oscilação vizinhos distorcidos
+3545308,Salto de Pirapora - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3545506,Sandovalina - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3547007,Santa Maria da Serra - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3547601,Santa Rosa de Viterbo - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2708105,Santana do Mundaú - AL,2015,agropecuária,a revisão do IBGE afastou o ano dos vizinhos
+3552304,Sud Mennucci - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3552502,Suzano - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3550506,São Pedro do Turvo - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2614808,Tacaratu - PE,2015,indústria,oscilação provável
+3553302,Tambaú - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3553955,Tarumã - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3555356,Ubarana - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3556107,Valentim Gentil - SP,2015,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3500709,Agudos - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3503000,Aramina - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3504404,Avanhandava - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3505203,Bariri - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3505005,Barão de Antonina - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3506706,Boa Esperança do Sul - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3506706,Boa Esperança do Sul - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3506805,Bocaina - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3506805,Bocaina - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2401651,Bodó - RN,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3507753,Brejo Alegre - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3507902,Brotas - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3508207,Buritizal - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2905206,Caetité - BA,2016,indústria,oscilação provável
+1502152,Canaã dos Carajás - PA,2016,indústria,oscilação provável
+3510153,Canitar - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2801504,Carmópolis - SE,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3117504,Conceição do Mato Dentro - MG,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3118007,Congonhas - MG,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3118007,Congonhas - MG,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3512803,Cosmópolis - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3514304,Dourado - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3514601,Dumont - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+1200252,Epitaciolândia - AC,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3515202,Estrela d'Oeste - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3516507,Gabriel Monteiro - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3516853,Gavião Peixoto - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3516903,General Salgado - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3516903,General Salgado - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2404309,Governador Dix-Sept Rosado - RN,2016,indústria,oscilação provável
+3518206,Guararapes - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3517406,Guaíra - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3519105,Iacanga - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3519501,Ibirarema - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2802809,Indiaroba - SE,2016,agropecuária,a revisão do IBGE afastou o ano dos vizinhos
+3520806,Inúbia Paulista - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3522208,Itapecerica da Serra - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3521804,Itaí - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3524501,Jaci - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2917706,Jaguarari - BA,2016,indústria,oscilação provável
+3524907,Jambeiro - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2405108,Jandaíra - RN,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2405108,Jandaíra - RN,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3526001,Junqueirópolis - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2406502,Lagoa Nova - RN,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3527603,Luís Antônio - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3528403,Mairinque - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3528858,Marapoama - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3529609,Meridiano - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3530201,Mirante do Paranapanema - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3530904,Mombuca - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3531803,Monte Mor - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3534005,Onda Verde - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3535002,Palestina - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5106299,Paranaíta - MT,2016,indústria,oscilação provável
+3536406,Paulicéia - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3536406,Paulicéia - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3536505,Paulínia - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3537156,Pedrinhas Paulista - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3149903,Perdões - MG,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3539509,Pitangueiras - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3204203,Piúma - ES,2016,indústria,oscilação provável
+3539608,Planalto - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3541604,Promissão - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3541653,Quadra - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3541802,Queiroz - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3543253,Ribeirão Grande - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos; o dado fiscal não acompanha
+3304508,Rio das Flores - RJ,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3546702,Santa Gertrudes - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3547908,Santo Antônio da Alegria - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3548054,Santo Antônio do Aracanguá - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3551306,Sebastianópolis do Sul - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2413359,Serra do Mel - RN,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2413359,Serra do Mel - RN,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3551900,Severínia - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3552304,Sud Mennucci - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3552304,Sud Mennucci - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3552551,Suzanápolis - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2110500,São Bento - MA,2016,serviços,oscilação inconclusiva
+2411601,São Bento do Norte - RN,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2411908,São Francisco do Oeste - RN,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4318507,São José do Norte - RS,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+4318606,São José do Ouro - RS,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+4318614,São José do Sul - RS,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3549904,São José dos Campos - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3553401,Tanabi - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3553856,Taquarivaí - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3553955,Tarumã - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2414159,Tenente Laurentino Cruz - RN,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3554300,Teodoro Sampaio - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2414407,Touros - RN,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3554953,Tuiuti - SP,2016,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3555356,Ubarana - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3555604,Uchoa - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3556107,Valentim Gentil - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3556305,Valparaíso - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2112852,Vila Nova dos Martírios - MA,2016,indústria,oscilação provável
+3557006,Votorantim - SP,2016,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3505005,Barão de Antonina - SP,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3509957,Canas - SP,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3513306,Cruzália - SP,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3516101,Florínea - SP,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3518305,Guararema - SP,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3519105,Iacanga - SP,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3521101,Ipeúna - SP,2017,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4312385,Monte Belo do Sul - RS,2017,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3532157,Nantes - SP,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3532702,Nipoã - SP,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3148806,Pedra do Anta - MG,2017,agropecuária,oscilação inconclusiva
+3537156,Pedrinhas Paulista - SP,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3539509,Pitangueiras - SP,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3540903,Pradópolis - SP,2017,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3544004,Rio das Pedras - SP,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2929701,Sátiro Dias - BA,2017,agropecuária,oscilação parcial
+4318499,São José do Inhacorá - RS,2017,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4318606,São José do Ouro - RS,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+1720499,São Valério - TO,2017,agropecuária,oscilação inconclusiva
+3553856,Taquarivaí - SP,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3554953,Tuiuti - SP,2017,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3555604,Uchoa - SP,2017,indústria,oscilação provável
+2500601,Alhandra - PB,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3502606,Aparecida d'Oeste - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3503703,Ariranha - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3505302,Barra Bonita - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3506201,Bento de Abreu - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3506201,Bento de Abreu - SP,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3201100,Bom Jesus do Norte - ES,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3507209,Borá - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3109709,Cachoeira de Minas - MG,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3511003,Castilho - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3511904,Clementina - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3512100,Colômbia - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3513850,Dirce Reis - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3514304,Dourado - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3202256,Governador Lindenberg - ES,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+5209705,Hidrolândia - GO,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3520905,Ipaussu - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3521101,Ipeúna - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3521101,Ipeúna - SP,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3521408,Iracemápolis - SP,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2404853,Itajá - RN,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3522901,Itapuí - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2920502,Maracás - BA,2018,indústria,oscilação provável
+3529500,Mendonça - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2407609,Messias Targino - RN,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3531902,Morro Agudo - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3532207,Narandiba - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3532801,Nova Aliança - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3532900,Nova Europa - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3532900,Nova Europa - SP,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3533601,Nuporanga - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3533601,Nuporanga - SP,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3534203,Orindiúva - SP,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3534757,Ouroeste - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3535705,Paraíso - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2310605,Penaforte - CE,2018,indústria,oscilação provável
+3537503,Pereiras - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3539608,Planalto - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3539905,Poloni - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3540903,Pradópolis - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3541703,Quatá - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3541802,Queiroz - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3541802,Queiroz - SP,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3542008,Quintana - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3544905,Sales Oliveira - SP,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3545704,Santa Albertina - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2409332,Santa Maria - RN,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2413359,Serra do Mel - RN,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3552551,Suzanápolis - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3552551,Suzanápolis - SP,2018,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2411601,São Bento do Norte - RN,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3549409,São Joaquim da Barra - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4318507,São José do Norte - RS,2018,serviços,oscilação provável
+2412559,São Miguel do Gostoso - RN,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3553609,Tapiratiba - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3553955,Tarumã - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3556909,Vista Alegre do Alto - SP,2018,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3101409,Albertina - MG,2019,serviços,oscilação provável
+2600807,Altinho - PE,2019,serviços,a revisão do IBGE afastou o ano dos vizinhos
+5000856,Angélica - MS,2019,indústria,oscilação inconclusiva
+1702307,Arapoema - TO,2019,indústria,oscilação provável
+2904050,Bonito - BA,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5203609,Brazabrantes - GO,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2905305,Cafarnaum - BA,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5204557,Caldazinha - GO,2019,serviços,a revisão do IBGE afastou o ano dos vizinhos
+5205000,Carmo do Rio Verde - GO,2019,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3514304,Dourado - SP,2019,serviços,a revisão do IBGE afastou o ano dos vizinhos
+4307864,Fagundes Varela - RS,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5208103,Formoso - GO,2019,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3202256,Governador Lindenberg - ES,2019,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3517406,Guaíra - SP,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3521408,Iracemápolis - SP,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3521408,Iracemápolis - SP,2019,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3131901,Itabirito - MG,2019,indústria,oscilação provável
+2915205,Itagibá - BA,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2406502,Lagoa Nova - RN,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3140001,Mariana - MG,2019,indústria,oscilação provável
+3529708,Miguelópolis - SP,2019,agropecuária,a revisão do IBGE afastou o ano dos vizinhos
+2921708,Morro do Chapéu - BA,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2922656,Nordestina - BA,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2923357,Ourolândia - BA,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2924504,Pindaí - BA,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3544905,Sales Oliveira - SP,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+3544905,Sales Oliveira - SP,2019,serviços,a revisão do IBGE afastou o ano dos vizinhos
+2930204,Sento Sé - BA,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2413359,Serra do Mel - RN,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+5220108,São Luís de Montes Belos - GO,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2933158,Várzea Nova - BA,2019,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2600203,Afrânio - PE,2020,indústria,oscilação provável
+2905404,Cairu - BA,2020,indústria,oscilação provável
+2605459,Fernando de Noronha - PE,2020,serviços,a revisão do IBGE afastou o ano dos vizinhos
+3522000,Itaju - SP,2020,indústria,a revisão do IBGE afastou o ano dos vizinhos
+2307254,Jijoca de Jericoacoara - CE,2020,serviços,a revisão do IBGE afastou o ano dos vizinhos
+5218789,Rio Quente - GO,2020,serviços,a revisão do IBGE afastou o ano dos vizinhos
+5219803,São Domingos - GO,2020,indústria,oscilação provável
+2210391,São Miguel do Fidalgo - PI,2020,indústria,a revisão do IBGE afastou o ano dos vizinhos
+4300034,Aceguá - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4300208,Ajuricaba - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+1700350,Aliança do Tocantins - TO,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4300505,Alpestre - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4300554,Alto Alegre - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+5200555,Alto Horizonte - GO,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3200409,Anchieta - ES,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4300661,André da Rocha - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3103009,Antônio Dias - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4300851,Arambaré - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4301503,Augusto Pestana - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3504404,Avanhandava - SP,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2101251,Bacabeira - MA,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4301875,Barra do Quaraí - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2800605,Barra dos Coqueiros - SE,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4301800,Barracão - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3105400,Barão de Cocais - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3106002,Bela Vista de Minas - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2201739,Betânia do Piauí - PI,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4302154,Boa Vista das Missões - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4302220,Boa Vista do Cadeado - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4302238,Boa Vista do Incra - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4202503,Bom Jardim da Serra - SC,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4302303,Bom Jesus - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4302501,Bossoroca - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4302584,Bozano - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3109006,Brumadinho - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4302907,Cacequi - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+5204250,Cachoeira Dourada - GO,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022; indústria negativa
+1703826,Cachoeirinha - TO,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4303301,Caibaté - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2401909,Caiçara do Rio do Vento - RN,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4304101,Campos Borges - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+1502152,Canaã dos Carajás - PA,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4304358,Candiota - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4304622,Capão Bonito do Sul - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4304655,Capão do Cipó - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3115359,Catas Altas - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4305009,Catuípe - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4204178,Cerro Negro - SC,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4305405,Chiapetta - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4305603,Colorado - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3117504,Conceição do Mato Dentro - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4305702,Condor - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4305871,Coronel Barros - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4305900,Coronel Bicaco - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4305975,Coxilha - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4306130,Cruzaltense - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+1502772,Curionópolis - PA,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2203271,Curral Novo do Piauí - PI,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4306379,Dilermando de Aguiar - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4306429,Dois Irmãos das Missões - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4306932,Entre-Ijuís - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4307054,Ernestina - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4307401,Esmeralda - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4307500,Espumoso - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4307815,Estrela Velha - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4307831,Eugênio de Castro - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4308409,Formigueiro - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+1708205,Formoso do Araguaia - TO,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4308458,Fortaleza dos Valos - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2404101,Galinhos - RN,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4308805,General Câmara - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2104305,Godofredo Viana - MA,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4309126,Gramado dos Loureiros - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4309258,Guabiju - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2506301,Guarabira - PB,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4307104,Herval - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4309803,Ibiaçá - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4309951,Ibirapuitã - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4310413,Inhacorá - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4110656,Iracema do Oeste - PR,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3131703,Itabira - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3131901,Itabirito - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4310553,Itacurubi - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3133709,Itatiaiuçu - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4310751,Ivorá - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4310876,Jacuizinho - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2917706,Jaguarari - BA,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4311130,Jari - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4311155,Jóia - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4311205,Júlio de Castilhos - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2205565,Lagoa do Barro do Piauí - PI,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4311270,Lagoa dos Três Cantos - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4311502,Lavras do Sul - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4311759,Manoel Viana - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3528858,Marapoama - SP,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3140001,Mariana - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4312138,Mato Castelhano - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4312179,Mato Queimado - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4311718,Maçambará - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2106755,Miranda do Norte - MA,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4312351,Montauri - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4312427,Mormaço - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4312625,Muliterno - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4312674,Nicolau Vergueiro - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3144805,Nova Lima - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4313334,Nova Ramada - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3146107,Ouro Preto - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+1505536,Parauapebas - PA,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3147709,Passa Tempo - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4314175,Pedras Altas - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3537008,Pedregulho - SP,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4314308,Pejuçara - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3303955,Pinheiral - RJ,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4314787,Ponte Preta - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4315313,Quatro Irmãos - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4315321,Quevedos - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4315354,Quinze de Novembro - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3154507,Riacho dos Machados - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3543105,Ribeirão Corrente - SP,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3154804,Rio Acima - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3155702,Rio Piracicaba - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4315958,Rolador - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4316436,Saldanha Marinho - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+1718808,Sampaio - TO,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4316709,Santa Bárbara do Sul - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4316733,Santa Cecília do Sul - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4316972,Santa Margarida do Sul - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+1506583,Santa Maria das Barreiras - PA,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4317004,Santana da Boa Vista - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4317707,Santo Antônio das Missões - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+5107875,Sapezal - MT,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3165537,Sarzedo - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+5007802,Selvíria - MS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4320321,Senador Salgado Filho - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4320503,Sertão - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4320578,Sete de Setembro - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+1720853,Sucupira - TO,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3548609,São Bento do Sapucaí - SP,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4318101,São Francisco de Assis - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2312403,São Gonçalo do Amarante - CE,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3161908,São Gonçalo do Rio Abaixo - MG,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4318457,São José das Missões - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4318507,São José do Norte - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4319125,São Martinho da Serra - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4319158,São Miguel das Missões - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3550704,São Sebastião - SP,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4319604,São Sepé - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4319737,São Valério do Sul - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4126678,Tamarana - PR,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2931400,Teodoro Sampaio - BA,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+2709152,Teotônio Vilela - AL,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4322004,Triunfo - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4322152,Tunas - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4322186,Tupanci do Sul - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4322202,Tupanciretã - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4322343,Ubiretama - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4322376,Unistalda - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4322350,União da Serra - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4219150,Vargem - SC,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4323200,Victor Graeff - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4323457,Vila Nova do Sul - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+4323754,Vitória das Missões - RS,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022
+3306305,Volta Redonda - RJ,2021,PIB total,PIB de 2021 mais de 40% fora da média de 2020 e 2022

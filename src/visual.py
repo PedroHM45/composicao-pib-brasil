@@ -1,4 +1,4 @@
-"""Constantes visuais compartilhadas entre notebooks e dashboard."""
+"""Constantes visuais usadas no notebook."""
 from src.config import (
     PERFIL_AGRO,
     PERFIL_INDUSTRIAL,

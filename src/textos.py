@@ -1,18 +1,18 @@
-"""Textos do projeto usados no painel e na exportação."""
+"""Textos do projeto usados na exportação."""
 from src.config import ANO_REF
 
-# Definir a tese (a primeira frase aparece em destaque no painel)
+# Definir a tese
 TESE_FRASE = "O Brasil é um país de economia desigual."
 TESE_DETALHE = (
     "A riqueza se concentra em poucos centros urbanos de serviços, enquanto um "
-    "terço dos municípios depende da administração pública, a indústria está em "
-    "poucos lugares e o agro ocupa boa parte do interior."
+    "terço dos municípios tem a administração pública como maior setor, a "
+    "indústria está em poucos lugares e o agro ocupa boa parte do interior."
 )
 
-# Definir a pergunta de cada página de análise, na ordem do roteiro
+# Definir a pergunta de cada parte da análise municipal
 PERGUNTAS = {
     "concentracao": "Quão concentrada é a riqueza no território?",
-    "dependencia": "Quem depende da administração pública?",
+    "dependencia": "Em quais municípios a administração pública é o maior setor?",
     "estrutura": "Como se distribuem serviços, indústria e agro?",
 }
 

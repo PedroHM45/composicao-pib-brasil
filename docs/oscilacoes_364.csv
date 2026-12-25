@@ -1,0 +1,365 @@
+﻿cod,municipio,ano,setor,ano_anterior_mi,no_ano_mi,ano_seguinte_mi,resultado,evidencia
+2901700,Antônio Cardoso - BA,2003,servicos,6,16,8,inconclusiva,sem fonte que confirme ou contradiga
+3503505,Areias - SP,2003,industria,1,15,1,inconclusiva,sem fonte que confirme ou contradiga
+2903607,Biritinga - BA,2003,industria,3,16,3,inconclusiva,sem fonte que confirme ou contradiga
+4302501,Bossoroca - RS,2003,agro,22,52,24,confirmada,produção agrícola (PAM)
+4304655,Capão do Cipó - RS,2003,agro,20,57,30,confirmada,produção agrícola (PAM)
+4304713,Caraá - RS,2003,agro,31,14,21,inconclusiva,produção do IBGE não acompanha
+2909208,Coronel João Sá - BA,2003,agro,31,7,19,confirmada,produção agrícola (PAM)
+5206404,Crixás - GO,2003,industria,53,31,84,inconclusiva,sem fonte que confirme ou contradiga
+1706258,Crixás do Tocantins - TO,2003,agro,3,11,4,confirmada,produção agrícola (PAM)
+4206207,Gravatal - SC,2003,servicos,17,36,15,inconclusiva,sem fonte que confirme ou contradiga
+5004106,Guia Lopes da Laguna - MS,2003,agro,11,30,14,confirmada,produção agrícola (PAM)
+2912400,Ibipeba - BA,2003,agro,18,7,12,confirmada,produção agrícola (PAM)
+2703700,Jaramataia - AL,2003,agro,8,3,7,parcial,explica só parte: produção agrícola (PAM)
+2205276,Jatobá do Piauí - PI,2003,agro,2,5,2,confirmada,produção agrícola (PAM)
+2918100,Jeremoabo - BA,2003,agro,45,15,29,confirmada,produção agrícola (PAM)
+4311155,Jóia - RS,2003,agro,39,114,55,confirmada,produção agrícola (PAM)
+5005251,Laguna Carapã - MS,2003,agro,46,107,50,confirmada,produção agrícola (PAM)
+2706000,Olivença - AL,2003,agro,6,2,5,confirmada,produção agrícola (PAM)
+2923308,Ouriçangas - BA,2003,agro,3,10,4,confirmada,silvicultura (PEVS)
+2924207,Pedro Alexandre - BA,2003,agro,16,6,12,confirmada,produção agrícola (PAM)
+4319158,São Miguel das Missões - RS,2003,agro,23,60,30,confirmada,produção agrícola (PAM)
+2930766,Sítio do Quinto - BA,2003,agro,30,7,19,confirmada,produção agrícola (PAM)
+4127882,Tunas do Paraná - PR,2003,agro,2,9,3,confirmada,silvicultura (PEVS)
+3503505,Areias - SP,2004,agro,8,3,6,confirmada,silvicultura (PEVS)
+2903102,Barra do Rocha - BA,2004,agro,5,13,8,confirmada,produção agrícola (PAM)
+2905305,Cafarnaum - BA,2004,agro,10,6,16,inconclusiva,produção do IBGE não acompanha
+1301159,Careiro da Várzea - AM,2004,agro,116,32,102,inconclusiva,produção do IBGE não acompanha
+2912707,Ibirapitanga - BA,2004,agro,12,36,19,confirmada,produção agrícola (PAM)
+4311627,Lindolfo Collor - RS,2004,agro,3,73,2,confirmada,silvicultura (PEVS)
+1715259,Novo Jardim - TO,2004,agro,2,10,2,parcial,explica só parte: produção agrícola (PAM)
+5216403,Paraúna - GO,2004,agro,135,253,93,confirmada,produção agrícola (PAM)
+1600154,Pedra Branca do Amapari - AP,2004,industria,25,11,20,inconclusiva,sem fonte que confirme ou contradiga
+1716604,Peixe - TO,2004,industria,78,196,84,provável,construção ou entrada de usina de energia
+2927705,Santa Cruz Cabrália - BA,2004,agro,36,96,37,confirmada,silvicultura (PEVS)
+3158300,Santana da Vargem - MG,2004,agro,10,26,14,confirmada,produção agrícola (PAM)
+4127882,Tunas do Paraná - PR,2004,agro,9,3,12,confirmada,silvicultura (PEVS)
+4300471,Almirante Tamandaré do Sul - RS,2005,agro,25,9,22,confirmada,produção agrícola (PAM)
+4302220,Boa Vista do Cadeado - RS,2005,agro,49,13,31,confirmada,produção agrícola (PAM)
+5101852,Bom Jesus do Araguaia - MT,2005,agro,13,22,10,confirmada,produção agrícola (PAM)
+4302584,Bozano - RS,2005,agro,13,5,10,confirmada,produção agrícola (PAM)
+4303202,Cacique Doble - RS,2005,agro,17,7,13,confirmada,produção agrícola (PAM)
+4303806,Campinas do Sul - RS,2005,agro,26,8,17,confirmada,produção agrícola (PAM)
+3111309,Campo do Meio - MG,2005,agro,21,8,22,confirmada,produção agrícola (PAM)
+4305371,Charrua - RS,2005,agro,15,6,13,confirmada,produção agrícola (PAM)
+4305871,Coronel Barros - RS,2005,agro,12,5,10,confirmada,produção agrícola (PAM)
+4305900,Coronel Bicaco - RS,2005,agro,34,10,27,confirmada,produção agrícola (PAM)
+4305975,Coxilha - RS,2005,agro,41,15,34,confirmada,produção agrícola (PAM)
+4306130,Cruzaltense - RS,2005,agro,12,4,8,confirmada,produção agrícola (PAM)
+4306429,Dois Irmãos das Missões - RS,2005,agro,18,7,14,confirmada,produção agrícola (PAM)
+4306924,Engenho Velho - RS,2005,agro,5,3,6,confirmada,produção agrícola (PAM)
+4307054,Ernestina - RS,2005,agro,23,8,19,confirmada,produção agrícola (PAM)
+4307831,Eugênio de Castro - RS,2005,agro,15,6,13,confirmada,produção agrícola (PAM)
+5103700,Feliz Natal - MT,2005,industria,40,140,38,inconclusiva,sem fonte que confirme ou contradiga
+4309803,Ibiaçá - RS,2005,agro,26,10,23,confirmada,produção agrícola (PAM)
+2915304,Itagimirim - BA,2005,agro,12,29,14,confirmada,silvicultura (PEVS)
+3202801,Itapemirim - ES,2005,industria,115,209,72,provável,petróleo e gás
+4310876,Jacuizinho - RS,2005,agro,21,8,16,confirmada,produção agrícola (PAM)
+4310900,Jacutinga - RS,2005,agro,18,6,15,confirmada,produção agrícola (PAM)
+3135001,Jaguaraçu - MG,2005,industria,0,8,1,confirmada,dado fiscal de Minas Gerais
+3203130,João Neiva - ES,2005,industria,70,156,91,inconclusiva,sem fonte que confirme ou contradiga
+4311155,Jóia - RS,2005,agro,55,22,45,confirmada,produção agrícola (PAM)
+4311205,Júlio de Castilhos - RS,2005,agro,86,33,66,confirmada,produção agrícola (PAM)
+2105963,Lagoa Grande do Maranhão - MA,2005,agro,9,5,10,confirmada,produção agrícola (PAM)
+4312138,Mato Castelhano - RS,2005,agro,20,7,16,confirmada,produção agrícola (PAM)
+4314134,Paulo Bento - RS,2005,agro,10,5,11,confirmada,produção agrícola (PAM)
+4314308,Pejuçara - RS,2005,agro,36,9,27,confirmada,produção agrícola (PAM)
+4315313,Quatro Irmãos - RS,2005,agro,24,9,17,confirmada,produção agrícola (PAM)
+4316105,Ronda Alta - RS,2005,agro,31,14,32,confirmada,produção agrícola (PAM)
+2927705,Santa Cruz Cabrália - BA,2005,agro,96,37,108,parcial,explica só parte: silvicultura (PEVS)
+3158300,Santana da Vargem - MG,2005,agro,26,14,35,confirmada,produção agrícola (PAM)
+4317954,Santo Expedito do Sul - RS,2005,agro,9,4,7,confirmada,produção agrícola (PAM)
+2411601,São Bento do Norte - RN,2005,industria,1,8,1,inconclusiva,sem fonte que confirme ou contradiga
+4319125,São Martinho da Serra - RS,2005,agro,28,12,22,confirmada,produção agrícola (PAM)
+4319364,São Pedro das Missões - RS,2005,agro,8,3,6,confirmada,produção agrícola (PAM)
+4322202,Tupanciretã - RS,2005,agro,117,49,100,confirmada,produção agrícola (PAM)
+4323200,Victor Graeff - RS,2005,agro,26,10,19,confirmada,produção agrícola (PAM)
+4323358,Vila Lângaro - RS,2005,agro,18,7,13,confirmada,produção agrícola (PAM)
+4300059,Água Santa - RS,2005,agro,24,9,18,confirmada,produção agrícola (PAM)
+2900801,Alcobaça - BA,2006,agro,129,37,170,confirmada,silvicultura (PEVS)
+5100409,Alto Garças - MT,2006,agro,144,55,93,confirmada,produção agrícola (PAM)
+4203154,Calmon - SC,2006,industria,13,43,12,inconclusiva,sem fonte que confirme ou contradiga
+2906907,Caravelas - BA,2006,agro,134,64,136,confirmada,silvicultura (PEVS)
+5104203,Guiratinga - MT,2006,agro,101,43,75,confirmada,produção agrícola (PAM)
+2912806,Ibirapuã - BA,2006,agro,14,73,22,confirmada,silvicultura (PEVS)
+3129905,Ibitiúra de Minas - MG,2006,agro,2,8,3,confirmada,produção agrícola (PAM)
+3132909,Itamogi - MG,2006,agro,15,38,14,confirmada,produção agrícola (PAM)
+5104542,Itanhangá - MT,2006,agro,32,13,28,confirmada,produção agrícola (PAM)
+3135001,Jaguaraçu - MG,2006,industria,8,1,10,confirmada,dado fiscal de Minas Gerais
+2917904,Jandaíra - BA,2006,agro,27,55,28,parcial,explica só parte: silvicultura (PEVS)
+3528106,Macaubal - SP,2006,agro,13,31,15,confirmada,rebanho de aves (PPM)
+3149952,Periquito - MG,2006,agro,2,18,2,confirmada,silvicultura (PEVS)
+3148608,Peçanha - MG,2006,agro,15,44,16,parcial,explica só parte: silvicultura (PEVS)
+5107040,Primavera do Leste - MT,2006,agro,391,115,249,confirmada,produção agrícola (PAM)
+2927705,Santa Cruz Cabrália - BA,2006,agro,37,108,43,inconclusiva,produção do IBGE não acompanha
+5107768,Santa Rita do Trivelato - MT,2006,agro,105,46,95,confirmada,produção agrícola (PAM)
+3158300,Santana da Vargem - MG,2006,agro,14,35,15,confirmada,produção agrícola (PAM)
+5107792,Santo Antônio do Leste - MT,2006,agro,151,52,112,confirmada,produção agrícola (PAM)
+2929701,Sátiro Dias - BA,2006,industria,35,70,27,inconclusiva,sem fonte que confirme ou contradiga
+2929354,São José da Vitória - BA,2006,industria,1,6,1,inconclusiva,sem fonte que confirme ou contradiga
+5108006,Tapurah - MT,2006,agro,107,44,85,confirmada,produção agrícola (PAM)
+2900355,Adustina - BA,2007,agro,40,93,47,confirmada,produção agrícola (PAM)
+3501509,Alvinlândia - SP,2007,agro,6,12,4,confirmada,produção agrícola (PAM)
+3104809,Augusto de Lima - MG,2007,agro,6,16,8,confirmada,valor em reais da silvicultura (PEVS)
+3129905,Ibitiúra de Minas - MG,2007,agro,8,3,8,confirmada,produção agrícola (PAM)
+3132602,Itamarati de Minas - MG,2007,industria,16,3,18,provável,mineração
+3132909,Itamogi - MG,2007,agro,38,14,32,confirmada,produção agrícola (PAM)
+3138104,Lassance - MG,2007,agro,10,34,13,confirmada,silvicultura (PEVS)
+2205904,Manoel Emídio - PI,2007,agro,6,2,6,confirmada,produção agrícola (PAM)
+3144359,Naque - MG,2007,agro,19,7,13,inconclusiva,produção do IBGE não acompanha
+2923803,Paripiranga - BA,2007,agro,41,109,37,confirmada,produção agrícola (PAM)
+3149952,Periquito - MG,2007,agro,18,2,22,parcial,explica só parte: silvicultura (PEVS)
+3540309,Pontes Gestal - SP,2007,agro,15,35,22,confirmada,produção agrícola (PAM)
+3551405,Serra Azul - SP,2007,agro,31,63,25,confirmada,silvicultura (PEVS)
+3552551,Suzanápolis - SP,2007,agro,14,6,21,confirmada,produção agrícola (PAM)
+1507201,São Domingos do Capim - PA,2007,agro,30,68,30,confirmada,produção agrícola (PAM)
+2929206,São Francisco do Conde - BA,2007,industria,642,1239,403,provável,refinaria
+2930766,Sítio do Quinto - BA,2007,agro,16,45,19,confirmada,produção agrícola (PAM)
+3103801,Arapuá - MG,2008,agro,5,47,7,parcial,explica só parte: silvicultura (PEVS)
+2101251,Bacabeira - MA,2008,industria,62,102,40,provável,dado fiscal do Maranhão confirma a queda seguinte: 139 em 2008 e 73 em 2009; falta 2007
+4202099,Barra Bonita - SC,2008,agro,9,23,10,contradita,"dado fiscal total de Santa Catarina sem pico: 9, 12 e 12"
+2102150,Brejo de Areia - MA,2008,agro,11,28,13,confirmada,produção agrícola (PAM)
+2102200,Buriti - MA,2008,agro,27,82,39,confirmada,produção agrícola (PAM)
+2905404,Cairu - BA,2008,industria,576,1230,596,provável,petróleo e gás
+1502152,Canaã dos Carajás - PA,2008,industria,362,913,427,provável,mineração
+3115359,Catas Altas - MG,2008,industria,24,109,25,confirmada,dado fiscal de Minas Gerais
+3301801,Engenheiro Paulo de Frontin - RJ,2008,industria,30,10,40,parcial,dado fiscal do Rio mostra parte da volta: 17 em 2008 e 28 em 2009; falta 2007
+3133709,Itatiaiuçu - MG,2008,industria,87,201,77,provável,mineração
+3135605,Jequitaí - MG,2008,agro,7,21,9,confirmada,silvicultura (PEVS)
+2105963,Lagoa Grande do Maranhão - MA,2008,agro,10,32,13,confirmada,produção agrícola (PAM)
+3138104,Lassance - MG,2008,agro,34,13,36,confirmada,silvicultura (PEVS)
+3203205,Linhares - ES,2008,industria,913,2076,853,provável,petróleo e gás
+2106359,Marajá do Sena - MA,2008,agro,13,40,17,confirmada,produção agrícola (PAM)
+3532058,Motuca - SP,2008,agro,39,17,39,confirmada,produção agrícola (PAM)
+5214861,Nova Glória - GO,2008,industria,3,25,3,inconclusiva,sem fonte que confirme ou contradiga
+1505304,Oriximiná - PA,2008,industria,268,552,259,inconclusiva,sem fonte que confirme ou contradiga
+3146107,Ouro Preto - MG,2008,industria,851,1809,881,confirmada,dado fiscal de Minas Gerais
+3536257,Parisi - SP,2008,agro,8,20,7,confirmada,produção agrícola (PAM)
+3148400,Paulistas - MG,2008,agro,4,14,5,confirmada,silvicultura (PEVS)
+2108108,Paulo Ramos - MA,2008,agro,17,42,22,confirmada,produção agrícola (PAM)
+3149952,Periquito - MG,2008,agro,2,22,3,parcial,explica só parte: silvicultura (PEVS)
+5106802,Porto dos Gaúchos - MT,2008,agro,25,57,23,confirmada,produção agrícola (PAM)
+3161908,São Gonçalo do Rio Abaixo - MG,2008,industria,212,509,233,confirmada,dado fiscal de Minas Gerais
+3168804,Tiradentes - MG,2008,industria,24,5,22,confirmada,dado fiscal de Minas Gerais
+2101251,Bacabeira - MA,2009,industria,102,40,80,provável,dado fiscal do Maranhão confirma a queda: 139 em 2008 e 73 em 2009; falta 2010
+2402501,Carnaubais - RN,2009,industria,35,14,29,provável,petróleo e gás
+4205159,Doutor Pedrinho - SC,2009,agro,5,15,4,parcial,explica só parte: produção agrícola (PAM)
+2104057,Estreito - MA,2009,industria,174,376,206,provável,construção ou entrada de usina de energia
+3202207,Fundão - ES,2009,industria,214,92,174,inconclusiva,sem fonte que confirme ou contradiga
+3516853,Gavião Peixoto - SP,2009,agro,17,8,23,confirmada,produção agrícola (PAM)
+3132909,Itamogi - MG,2009,agro,32,13,26,confirmada,produção agrícola (PAM)
+2105450,Jatobá - MA,2009,agro,8,2,9,confirmada,produção agrícola (PAM)
+4210308,Major Vieira - SC,2009,agro,56,124,49,confirmada,produção agrícola (PAM)
+3140530,Martins Soares - MG,2009,agro,24,13,27,confirmada,produção agrícola (PAM)
+1712702,Mateiros - TO,2009,agro,39,69,30,inconclusiva,produção do IBGE não acompanha
+4116604,Nova América da Colina - PR,2009,industria,6,28,9,provável,obra: 502 pessoas na construção só em 2009 (Cempre)
+5214804,Nova Aurora - GO,2009,industria,1,10,1,provável,construção ou entrada de usina de energia
+3145109,Nova Resende - MG,2009,servicos,57,28,56,confirmada,dado fiscal de Minas Gerais
+3146107,Ouro Preto - MG,2009,industria,1809,881,2412,confirmada,dado fiscal de Minas Gerais
+1600154,Pedra Branca do Amapari - AP,2009,industria,47,15,57,provável,mina de ouro Amapari suspensa em janeiro de 2009
+3544509,Rubinéia - SP,2009,agro,5,20,7,confirmada,produção agrícola (PAM)
+3160900,São Brás do Suaçuí - MG,2009,industria,2,16,2,provável,obra: 350 pessoas na construção só em 2009 (Cempre)
+5105507,Vila Bela da Santíssima Trindade - MT,2009,industria,45,10,46,inconclusiva,sem fonte que confirme ou contradiga
+2200459,Alvorada do Gurguéia - PI,2010,agro,14,5,17,confirmada,produção agrícola (PAM)
+3103108,Antônio Prado de Minas - MG,2010,industria,1,9,1,provável,construção foi atividade principal no ano
+3107208,Bocaina de Minas - MG,2010,industria,2,13,2,provável,"obra: 253 pessoas na construção em 2010 (Cempre), uma das maiores atividades no ano"
+2201903,Bom Jesus - PI,2010,agro,71,33,87,confirmada,produção agrícola (PAM)
+4304358,Candiota - RS,2010,industria,256,534,179,provável,construção ou entrada de usina de energia
+5205513,Cocalzinho de Goiás - GO,2010,industria,91,34,144,inconclusiva,sem fonte que confirme ou contradiga
+1502855,Curuá - PA,2010,agro,30,52,21,confirmada,produção agrícola (PAM)
+3142254,Miravânia - MG,2010,servicos,5,17,5,inconclusiva,sem fonte que confirme ou contradiga
+5108907,Nova Maringá - MT,2010,agro,93,46,120,confirmada,valor em reais da produção agrícola (PAM)
+5106240,Nova Ubiratã - MT,2010,agro,248,126,302,confirmada,produção agrícola (PAM)
+2705606,Novo Lino - AL,2010,industria,2,30,3,provável,construção foi atividade principal no ano
+4211892,Painel - SC,2010,servicos,5,16,7,contradita,dado fiscal de Santa Catarina
+2207405,Palmeira do Piauí - PI,2010,agro,22,11,25,confirmada,produção agrícola (PAM)
+2208551,Porto Alegre do Piauí - PI,2010,agro,5,2,6,confirmada,produção agrícola (PAM)
+5107248,Santa Carmem - MT,2010,agro,61,25,83,confirmada,produção agrícola (PAM)
+5107925,Sorriso - MT,2010,agro,605,285,795,confirmada,produção agrícola (PAM)
+3153509,Alto Jequitibá - MG,2011,agro,31,66,21,confirmada,produção agrícola (PAM)
+3507209,Borá - SP,2011,industria,25,14,33,inconclusiva,sem fonte que confirme ou contradiga
+3509908,Cananéia - SP,2011,industria,264,567,249,provável,petróleo e gás
+3513207,Cristais Paulista - SP,2011,agro,58,32,74,confirmada,produção agrícola (PAM)
+3122355,Divisa Alegre - MG,2011,agro,8,37,5,confirmada,silvicultura (PEVS)
+3521705,Itaberá - SP,2011,agro,89,55,128,confirmada,produção agrícola (PAM)
+2607802,Itaquitinga - PE,2011,industria,46,111,35,provável,construção foi atividade principal no ano
+3140530,Martins Soares - MG,2011,agro,27,56,21,confirmada,produção agrícola (PAM)
+2309409,Novo Oriente - CE,2011,agro,8,49,12,confirmada,produção agrícola (PAM)
+4215752,São Bernardino - SC,2011,industria,19,4,27,vizinhos distorcidos,os anos ao lado é que parecem inflados
+1721307,Tupiratins - TO,2011,agro,7,3,10,parcial,explica só parte: produção agrícola (PAM)
+3170438,União de Minas - MG,2011,agro,40,87,39,confirmada,produção agrícola (PAM)
+2100204,Alcântara - MA,2012,industria,8,59,8,provável,construção foi atividade principal no ano
+1501303,Barcarena - PA,2012,industria,997,364,997,contradita,"dado fiscal do Pará sem queda: 2.522, 2.591 e 2.746"
+2301950,Barreira - CE,2012,industria,7,46,10,inconclusiva,sem fonte que confirme ou contradiga
+4302220,Boa Vista do Cadeado - RS,2012,agro,75,36,116,confirmada,produção agrícola (PAM)
+3108503,Botumirim - MG,2012,agro,14,106,15,confirmada,silvicultura (PEVS)
+4302584,Bozano - RS,2012,agro,26,11,41,confirmada,produção agrícola (PAM)
+2801405,Carira - SE,2012,agro,53,15,72,confirmada,produção agrícola (PAM)
+4305009,Catuípe - RS,2012,agro,75,33,109,confirmada,produção agrícola (PAM)
+4305157,Cerro Grande - RS,2012,agro,17,8,22,confirmada,produção agrícola (PAM)
+4305306,Chapada - RS,2012,agro,114,56,155,confirmada,produção agrícola (PAM)
+4305405,Chiapetta - RS,2012,agro,61,22,92,confirmada,produção agrícola (PAM)
+3511904,Clementina - SP,2012,industria,68,10,51,confirmada,dado fiscal de São Paulo
+4305603,Colorado - RS,2012,agro,51,29,79,confirmada,produção agrícola (PAM)
+4305702,Condor - RS,2012,agro,64,34,99,confirmada,produção agrícola (PAM)
+3118809,Coração de Jesus - MG,2012,agro,39,181,58,parcial,explica só parte: silvicultura (PEVS)
+4306429,Dois Irmãos das Missões - RS,2012,agro,40,17,54,confirmada,produção agrícola (PAM)
+3123809,Engenheiro Navarro - MG,2012,agro,7,70,8,confirmada,silvicultura (PEVS)
+3124807,Estrela do Sul - MG,2012,agro,375,744,412,confirmada,silvicultura (PEVS)
+4307831,Eugênio de Castro - RS,2012,agro,59,18,86,confirmada,produção agrícola (PAM)
+3126604,Francisco Dumont - MG,2012,agro,10,144,11,confirmada,silvicultura (PEVS)
+4309001,Giruá - RS,2012,agro,127,58,170,confirmada,produção agrícola (PAM)
+3127354,Glaucilândia - MG,2012,agro,3,28,2,confirmada,silvicultura (PEVS)
+2104305,Godofredo Viana - MA,2012,industria,83,160,65,provável,mineração
+3127800,Grão Mogol - MG,2012,agro,51,359,74,confirmada,silvicultura (PEVS)
+3128253,Guaraciama - MG,2012,agro,13,184,21,confirmada,silvicultura (PEVS)
+3518107,Guarantã - SP,2012,agro,36,11,30,confirmada,produção agrícola (PAM)
+4310405,Independência - RS,2012,agro,60,22,68,confirmada,produção agrícola (PAM)
+4310413,Inhacorá - RS,2012,agro,16,5,23,confirmada,produção agrícola (PAM)
+2703304,Inhapi - AL,2012,industria,2,38,2,provável,construção entre as maiores atividades só em 2012; trecho 3 do Canal do Sertão
+4207858,Irati - SC,2012,servicos,12,6,16,vizinhos distorcidos,os anos ao lado é que parecem inflados
+3136579,Josenópolis - MG,2012,agro,12,143,10,confirmada,silvicultura (PEVS)
+4311155,Jóia - RS,2012,agro,144,61,220,confirmada,produção agrícola (PAM)
+3137304,Lagoa dos Patos - MG,2012,agro,7,72,8,confirmada,silvicultura (PEVS)
+4311429,Lajeado do Bugre - RS,2012,agro,14,7,19,confirmada,produção agrícola (PAM)
+4211454,Nova Itaberaba - SC,2012,industria,31,10,38,vizinhos distorcidos,os anos ao lado é que parecem inflados
+4313334,Nova Ramada - RS,2012,agro,35,15,45,confirmada,produção agrícola (PAM)
+3145455,Olhos-d'Água - MG,2012,agro,33,292,27,confirmada,silvicultura (PEVS)
+4314308,Pejuçara - RS,2012,agro,68,35,109,confirmada,produção agrícola (PAM)
+4119954,Pontal do Paraná - PR,2012,industria,31,162,48,provável,construção foi atividade principal no ano
+4316428,Sagrada Família - RS,2012,agro,13,7,20,confirmada,produção agrícola (PAM)
+4316436,Saldanha Marinho - RS,2012,agro,33,14,53,confirmada,produção agrícola (PAM)
+4215356,Saltinho - SC,2012,industria,3,25,4,contradita,dado fiscal de Santa Catarina
+3166808,Serra do Salitre - MG,2012,agro,91,157,81,confirmada,produção agrícola (PAM)
+4320578,Sete de Setembro - RS,2012,agro,21,11,29,confirmada,produção agrícola (PAM)
+4215752,São Bernardino - SC,2012,industria,4,27,5,contradita,dado fiscal de Santa Catarina
+3204807,São José do Calçado - ES,2012,industria,25,81,20,contradita,dado fiscal do Espírito Santo sem a queda seguinte: 66 em 2012 e 78 em 2013; série antiga do IBGE sem pico em 2012
+3162658,São João do Pacuí - MG,2012,agro,5,41,4,parcial,explica só parte: silvicultura (PEVS)
+3168200,Tapiraí - MG,2012,agro,19,46,22,parcial,explica só parte: silvicultura (PEVS)
+4321857,Três Palmeiras - RS,2012,agro,26,14,41,confirmada,produção agrícola (PAM)
+4322152,Tunas - RS,2012,agro,22,11,29,confirmada,produção agrícola (PAM)
+3170503,Urucânia - MG,2012,industria,31,101,30,provável,construção foi atividade principal no ano
+4323754,Vitória das Missões - RS,2012,agro,25,10,35,confirmada,produção agrícola (PAM)
+4201802,Atalanta - SC,2013,servicos,22,51,29,inconclusiva,sem fonte que confirme ou contradiga
+2701902,Chã Preta - AL,2013,agro,22,6,22,inconclusiva,produção do IBGE não acompanha
+2203230,Currais - PI,2013,agro,51,26,75,confirmada,produção agrícola (PAM)
+2204402,Gilbués - PI,2013,agro,68,31,79,confirmada,produção agrícola (PAM)
+4206751,Ibiam - SC,2013,industria,3,20,4,contradita,dado fiscal de Santa Catarina; sem emprego na construção
+3132909,Itamogi - MG,2013,agro,48,18,43,confirmada,produção agrícola (PAM)
+3134509,Itutinga - MG,2013,industria,14,32,12,confirmada,geração da hidrelétrica (ONS)
+3138674,Luisburgo - MG,2013,agro,26,14,27,confirmada,valor em reais da produção agrícola (PAM)
+2920601,Maragogipe - BA,2013,industria,209,403,198,provável,construção foi atividade principal no ano
+3145109,Nova Resende - MG,2013,agro,104,46,75,confirmada,produção agrícola (PAM)
+5215405,Ouro Verde de Goiás - GO,2013,agro,42,99,46,inconclusiva,produção do IBGE não acompanha
+2207405,Palmeira do Piauí - PI,2013,agro,30,14,24,confirmada,produção agrícola (PAM)
+4212205,Papanduva - SC,2013,servicos,134,419,157,contradita,dado fiscal de Santa Catarina
+1505601,Peixe-Boi - PA,2013,agro,8,29,8,confirmada,produção agrícola (PAM)
+2708105,Santana do Mundaú - AL,2013,agro,233,101,175,confirmada,produção agrícola (PAM)
+3166808,Serra do Salitre - MG,2013,agro,157,81,155,confirmada,produção agrícola (PAM)
+3551801,Sete Barras - SP,2013,agro,120,50,99,confirmada,produção agrícola (PAM)
+3163904,São Pedro da União - MG,2013,agro,32,16,28,confirmada,produção agrícola (PAM)
+3165107,São Tomás de Aquino - MG,2013,agro,39,20,42,confirmada,produção agrícola (PAM)
+2900355,Adustina - BA,2014,agro,52,20,66,confirmada,produção agrícola (PAM)
+2401453,Baraúna - RN,2014,industria,190,88,217,inconclusiva,sem fonte que confirme ou contradiga
+2401651,Bodó - RN,2014,industria,8,27,8,confirmada,causa informada pelo IBGE: equipamentos de energia eólica
+3507308,Boracéia - SP,2014,industria,110,60,167,confirmada,geração da hidrelétrica (ONS)
+3508108,Buritama - SP,2014,industria,237,127,369,confirmada,geração da hidrelétrica (ONS)
+2403004,Cruzeta - RN,2014,industria,9,308,13,confirmada,causa informada pelo IBGE: minério de ferro
+2304301,Farias Brito - CE,2014,agro,19,90,28,confirmada,produção agrícola (PAM)
+3130705,Indianópolis - MG,2014,agro,200,96,243,inconclusiva,produção do IBGE não acompanha
+3302106,Itaocara - RJ,2014,servicos,155,646,215,inconclusiva,sem fonte que confirme ou contradiga
+3134509,Itutinga - MG,2014,industria,32,12,31,confirmada,geração da hidrelétrica (ONS)
+2703502,Jacuípe - AL,2014,agro,17,41,22,inconclusiva,produção do IBGE não acompanha
+3136579,Josenópolis - MG,2014,agro,10,1,11,confirmada,silvicultura (PEVS)
+2921708,Morro do Chapéu - BA,2014,industria,61,19,96,provável,"emprego na construção: 95, 45 e 83 (Cempre)"
+1505437,Ourilândia do Norte - PA,2014,industria,93,464,145,confirmada,causa informada pelo IBGE: níquel
+3146255,Padre Carvalho - MG,2014,agro,15,2,18,confirmada,valor em reais da silvicultura (PEVS)
+2900355,Adustina - BA,2015,agro,20,66,14,confirmada,produção agrícola (PAM)
+5003488,Dois Irmãos do Buriti - MS,2015,agro,66,193,64,confirmada,silvicultura (PEVS)
+3124807,Estrela do Sul - MG,2015,agro,328,42,249,parcial,explica só parte: silvicultura (PEVS)
+2104073,Feira Nova do Maranhão - MA,2015,agro,15,39,21,confirmada,silvicultura (PEVS)
+3519253,Iaras - SP,2015,agro,31,3,46,confirmada,valor em reais da produção agrícola (PAM)
+2205607,Landri Sales - PI,2015,agro,20,37,15,inconclusiva,produção do IBGE não acompanha
+3527603,Luís Antônio - SP,2015,industria,902,382,688,contradita,dado fiscal de São Paulo; valor original do IBGE era normal
+5213087,Minaçu - GO,2015,industria,455,1123,582,inconclusiva,sem fonte que confirme ou contradiga
+3543253,Ribeirão Grande - SP,2015,industria,129,73,169,vizinhos distorcidos,"dado fiscal de São Paulo: 98 em 2015, 35 em 2016 e 24 em 2018; o IBGE publicou 61 para 2016 e revisou para 169"
+2614808,Tacaratu - PE,2015,industria,7,120,7,provável,construção ou entrada de usina de energia
+3170651,Vargem Grande do Rio Pardo - MG,2015,agro,6,19,6,confirmada,silvicultura (PEVS)
+2313955,Varjota - CE,2015,agro,73,26,83,confirmada,produção agrícola (PAM)
+5200308,Alexânia - GO,2016,servicos,359,873,379,contradita,"dado fiscal de Goiás sem pico: 483, 545 e 641"
+2100501,Alto Parnaíba - MA,2016,agro,186,83,165,confirmada,produção agrícola (PAM)
+2201150,Baixa Grande do Ribeiro - PI,2016,agro,337,95,499,confirmada,produção agrícola (PAM)
+2905206,Caetité - BA,2016,industria,245,139,378,provável,construção ou entrada de usina de energia
+1502152,Canaã dos Carajás - PA,2016,industria,2413,1216,2843,provável,mineração
+2203230,Currais - PI,2016,agro,73,22,97,confirmada,produção agrícola (PAM)
+2911105,Formosa do Rio Preto - BA,2016,agro,1008,534,1057,confirmada,valor em reais da produção agrícola (PAM)
+2204402,Gilbués - PI,2016,agro,84,28,87,confirmada,valor em reais da produção agrícola (PAM)
+2404309,Governador Dix-Sept Rosado - RN,2016,industria,84,32,65,provável,petróleo e gás
+3520400,Ilhabela - SP,2016,industria,4946,1572,3981,confirmada,causa informada pelo IBGE: petróleo
+2917706,Jaguarari - BA,2016,industria,167,54,249,provável,mineração
+5004908,Jaraguari - MS,2016,agro,68,172,81,confirmada,silvicultura (PEVS)
+2106102,Loreto - MA,2016,agro,79,40,97,confirmada,produção agrícola (PAM)
+3302700,Maricá - RJ,2016,industria,5383,2330,6093,confirmada,causa informada pelo IBGE: petróleo
+1712702,Mateiros - TO,2016,agro,70,28,86,confirmada,valor em reais da produção agrícola (PAM)
+3142205,Miraí - MG,2016,industria,72,29,83,confirmada,dado fiscal de Minas Gerais
+2308401,Missão Velha - CE,2016,agro,264,106,315,confirmada,produção agrícola (PAM)
+2206605,Monte Alegre do Piauí - PI,2016,agro,47,25,63,confirmada,produção agrícola (PAM)
+3534005,Onda Verde - SP,2016,servicos,95,40,68,contradita,dado fiscal de São Paulo; valor original do IBGE era normal
+5106299,Paranaíta - MT,2016,industria,454,157,362,provável,construção ou entrada de usina de energia
+3204203,Piúma - ES,2016,industria,191,65,139,provável,petróleo e gás
+2410256,Porto do Mangue - RN,2016,industria,60,25,43,confirmada,causa informada pelo IBGE: petróleo
+3204302,Presidente Kennedy - ES,2016,servicos,1196,547,996,confirmada,causa informada pelo IBGE: petróleo
+2109502,Riachão - MA,2016,agro,113,62,144,confirmada,produção agrícola (PAM)
+2208908,Ribeiro Gonçalves - PI,2016,agro,151,48,231,confirmada,valor em reais da produção agrícola (PAM)
+3543105,Ribeirão Corrente - SP,2016,agro,23,53,25,confirmada,produção agrícola (PAM)
+2109700,Sambaíba - MA,2016,agro,139,38,130,confirmada,produção agrícola (PAM)
+2209203,Santa Filomena - PI,2016,agro,105,29,128,confirmada,produção agrícola (PAM)
+3165909,Senador Modestino Gonçalves - MG,2016,agro,40,5,54,confirmada,silvicultura (PEVS)
+1720853,Sucupira - TO,2016,agro,34,17,35,confirmada,produção agrícola (PAM)
+2110500,São Bento - MA,2016,servicos,75,238,91,inconclusiva,sem fonte que confirme ou contradiga
+2928901,São Desidério - BA,2016,agro,1773,832,1502,confirmada,valor em reais da produção agrícola (PAM)
+2110658,São Domingos do Azeitão - MA,2016,agro,64,30,78,confirmada,valor em reais da produção agrícola (PAM)
+2112001,Tasso Fragoso - MA,2016,agro,501,324,718,confirmada,produção agrícola (PAM)
+2112852,Vila Nova dos Martírios - MA,2016,industria,4,108,4,provável,construção foi atividade principal no ano
+2301406,Aratuba - CE,2017,agro,25,66,34,confirmada,produção agrícola (PAM)
+3109253,Bugre - MG,2017,agro,6,18,4,confirmada,silvicultura (PEVS)
+4203956,Capivari de Baixo - SC,2017,industria,308,15,431,contradita,dado fiscal de Santa Catarina e geração da usina (ONS)
+3114907,Casa Grande - MG,2017,agro,13,34,17,confirmada,silvicultura (PEVS)
+3137106,Lagamar - MG,2017,industria,32,110,32,confirmada,dado fiscal de Minas Gerais
+3142502,Monjolos - MG,2017,industria,3,13,3,confirmada,dado fiscal de Minas Gerais
+3148806,Pedra do Anta - MG,2017,agro,6,19,8,inconclusiva,produção do IBGE não acompanha
+2707404,Porto de Pedras - AL,2017,agro,78,193,112,confirmada,produção agrícola (PAM)
+3153905,Raposos - MG,2017,industria,43,142,47,confirmada,dado fiscal de Minas Gerais
+2929701,Sátiro Dias - BA,2017,agro,65,29,78,parcial,explica só parte: produção agrícola (PAM)
+2708204,São Brás - AL,2017,agro,33,67,31,confirmada,produção agrícola (PAM)
+1720499,São Valério - TO,2017,agro,23,84,36,inconclusiva,produção do IBGE não acompanha
+1304104,Tapauá - AM,2017,agro,92,207,115,confirmada,produção agrícola (PAM)
+3555604,Uchoa - SP,2017,industria,31,131,22,provável,"emprego na indústria de alimentos: 52, 264 e 49 (Cempre)"
+2603603,Camutanga - PE,2018,industria,80,35,93,confirmada,"dado fiscal de Pernambuco: 237, 103 e 145 em 2017, 2018 e 2019"
+2801405,Carira - SE,2018,agro,57,11,86,confirmada,produção agrícola (PAM)
+4205555,Frei Rogério - SC,2018,agro,31,15,32,confirmada,produção agrícola (PAM)
+5004908,Jaraguari - MS,2018,agro,81,341,84,confirmada,silvicultura (PEVS)
+3527306,Louveira - SP,2018,industria,3633,1675,4060,confirmada,dado fiscal de São Paulo
+2920502,Maracás - BA,2018,industria,186,494,236,provável,mineração
+2922052,Mulungu do Morro - BA,2018,industria,5,233,6,confirmada,causa informada pelo IBGE: indústria de transformação
+3534203,Orindiúva - SP,2018,industria,225,76,152,contradita,dado fiscal de São Paulo; valor original do IBGE era normal
+3536307,Patrocínio Paulista - SP,2018,industria,380,153,278,contradita,dado fiscal de São Paulo; valor original do IBGE era normal
+2310605,Penaforte - CE,2018,industria,5,107,5,provável,construção foi atividade principal no ano
+4318507,São José do Norte - RS,2018,servicos,141,320,148,provável,entrega de plataforma no estaleiro
+3101409,Albertina - MG,2019,servicos,46,18,54,provável,"dado fiscal de Minas confirma o nível baixo e a volta em 2020 (81, 33, 32 e 74 de 2017 a 2020), mas a queda aparece já em 2018"
+5000856,Angélica - MS,2019,industria,292,121,326,inconclusiva,sem fonte que confirme ou contradiga
+1702307,Arapoema - TO,2019,industria,173,70,225,provável,construção foi atividade principal no ano
+3112109,Caparaó - MG,2019,agro,21,9,29,confirmada,valor em reais da produção agrícola (PAM)
+3123528,Durandé - MG,2019,agro,25,10,40,confirmada,produção agrícola (PAM)
+5004403,Inocência - MS,2019,agro,179,284,113,confirmada,silvicultura (PEVS)
+3202652,Irupi - ES,2019,agro,62,25,81,confirmada,produção agrícola (PAM)
+3131901,Itabirito - MG,2019,industria,3077,1272,4102,provável,mineração
+3140001,Mariana - MG,2019,industria,1409,768,1696,provável,mineração
+3204658,São Domingos do Norte - ES,2019,industria,101,237,90,contradita,"dado fiscal do Espírito Santo cai no ano: 282, 212 e 274"
+2600203,Afrânio - PE,2020,industria,6,84,7,provável,construção entre as maiores atividades só em 2020
+2905404,Cairu - BA,2020,industria,577,298,921,provável,petróleo e gás
+5004403,Inocência - MS,2020,agro,284,113,195,confirmada,silvicultura (PEVS)
+2921708,Morro do Chapéu - BA,2020,industria,318,138,262,confirmada,"parcela no valor adicionado fiscal da Bahia: 1,03%, 0,29% e 0,36% em 2019, 2020 e 2021"
+5219803,São Domingos - GO,2020,industria,43,112,31,provável,construção ou entrada de usina de energia
+1720200,São Miguel do Tocantins - TO,2020,agro,109,49,127,confirmada,silvicultura (PEVS)

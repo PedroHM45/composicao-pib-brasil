@@ -8,15 +8,12 @@ __pycache__/
 
 # Segredos locais
 .env
-.streamlit/secrets.toml
 
 # Dados originais (grandes e regeneráveis)
 data/raw/*
 !data/raw/.gitkeep
 !data/raw/recortes/
-
-# Arquivos gerados pelo app (malhas estáticas)
-app/static/
+!data/raw/sidra/
 
 # Notebooks para estudo
 notebooks/*_estudo.ipynb
