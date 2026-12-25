@@ -16,6 +16,9 @@ from mapa import (
     LIMITE_LARGURA, LIMITES_MAPA, ZOOM_INICIAL,
     _camada_fundo, _escala_discreta, _linhas_divisa,
 )
+from src.indicadores import (
+    composicao_nacional, participacoes, quociente_locacional, setor_dominante,
+)
 
 # Definir os setores (do maior ao menor peso nacional), nomes e cores
 SETORES = ["vab_servicos", "vab_industria", "vab_adm_publica", "vab_agro"]
@@ -57,18 +60,12 @@ TEXTO_CLARO = TEXTO
 def resumo_setores():
     """Calcular peso nacional, mediana dos municípios e setor dominante."""
     base = carregar_base("Município")
-    partes = ["part_" + s for s in SETORES]
+    nacional = composicao_nacional(base) * 100
 
-    # Somar a economia de todos os municípios (mesmo critério do card Brasil)
-    soma = {s: base[s].sum() for s in SETORES}
-    total = sum(soma.values())
-    nacional = {s: soma[s] / total * 100 for s in SETORES}
-
-    # Usar só municípios com composição válida na mediana e no dominante
-    df = base[base[partes].notna().all(axis=1)]
-    mediana = {s: df["part_" + s].median() for s in SETORES}
-    contagem = df[partes].idxmax(axis=1).value_counts(normalize=True) * 100
-    dominante = {s: float(contagem.get("part_" + s, 0.0)) for s in SETORES}
+    # A mediana e o dominante ignoram municípios sem composição válida
+    mediana = participacoes(base).median() * 100
+    contagem = setor_dominante(base).value_counts(normalize=True) * 100
+    dominante = contagem.reindex(SETORES, fill_value=0.0)
     return nacional, mediana, dominante
 
 
@@ -218,12 +215,9 @@ def tabela_ql():
 
     # Somar a economia de cada setor por estado
     uf = base.groupby("uf_sigla")[SETORES].sum()
-    peso_uf = uf.div(uf.sum(axis=1), axis=0)
-    peso_br = uf.sum() / uf.sum().sum()
-
-    # Dividir o peso do estado pelo peso do país
-    ql = peso_uf / peso_br
-    return ql, peso_uf * 100, peso_br * 100
+    peso_br = composicao_nacional(base)
+    ql = quociente_locacional(uf, peso_br)
+    return ql, participacoes(uf) * 100, peso_br * 100
 
 
 def fig_ql(setor):

@@ -39,12 +39,10 @@ def mostrar_ranking(nivel, n=10):
     top["p_pop"] = top["populacao"] / base["populacao"].sum() * 100
     top["acum"] = top["p_pib"].cumsum()
 
-    # Montar as linhas (municípios mostram a UF)
+    # Montar as linhas (o nome do município já traz a UF)
     linhas = ""
     for pos, (_, r) in enumerate(top.iterrows(), start=1):
         nome = html.escape(str(r[cfg["nome"]]))
-        if nivel == "Município":
-            nome += f" ({html.escape(str(r['uf_sigla']))})"
         linhas += (
             f'<div class="lin"><span class="pos">{pos}</span>'
             f'<span class="n">{nome}</span>'

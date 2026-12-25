@@ -6,7 +6,6 @@ import streamlit as st
 from shapely.geometry import shape
 
 import dados  # noqa: F401  (ajusta o caminho de src)
-from calculos import curva_lorenz, n_para_participacao
 from componentes import br
 from cores import (
     AZUL_CLARO, CINZA_LINHA, CINZA_RESTO, DIVISA_SUAVE, OURO, SILHUETA, TEXTO,
@@ -16,7 +15,7 @@ from dados import carregar_base, carregar_malha
 from estatico import garantir_malha
 from mapa import ALTURA, CENTRO, FUNDO_COR, LIMITES_MAPA, ZOOM_INICIAL, _camada_fundo
 from painel import _reais_mil
-from src.indicadores import gini
+from src.indicadores import curva_lorenz, gini, n_para_participacao
 
 # Definir as cores dos gráficos
 COR_PIB = OURO
@@ -104,7 +103,7 @@ def _bolhas(df, total, nome, cor, opacidade, pib_max):
     ])
     return go.Scattermap(
         lon=df["lon"], lat=df["lat"], mode="markers", name=nome,
-        text=df["nome"] + " (" + df["uf_sigla"] + ")", customdata=textos,
+        text=df["nome"], customdata=textos,
         marker=dict(size=tamanho, color=cor, opacity=opacidade),
         hovertemplate="<b>%{text}</b><br>PIB: %{customdata[0]}<br>"
                       "%{customdata[1]} do PIB nacional<extra></extra>",

@@ -38,11 +38,13 @@ Estes arquivos alimentam o painel. Estão no repositório, então o painel roda 
 | `pib_municipios_2021.csv` | PIB, valor adicionado por setor e população dos municípios |
 | `pib_uf_2021.csv` | Os mesmos indicadores, agregados por estado |
 | `pib_regioes_2021.csv` | Os mesmos indicadores, agregados por região |
-| `perfis_2021.csv` | Perfil econômico de cada município e indicadores de concentração setorial |
+| `perfis_2021.csv` | Código do município, número do grupo e nome do perfil econômico |
 | `recortes_2021.csv` | Marcação dos municípios em MATOPIBA, Semiárido e metrópoles |
 | `malha_municipios_2021.geojson` | Limites dos municípios |
 | `malha_uf_2021.geojson` | Limites dos estados |
 | `malha_regioes_2021.geojson` | Limites das regiões |
+
+O índice de concentração setorial (HHI) e os quadrantes de concentração × renda não ficam em arquivo: `src/base.py` os calcula ao ler a base municipal.
 
 ## 4. Etapas do pipeline
 
@@ -54,4 +56,4 @@ O comando `python -m src.pipeline` executa as etapas em sequência.
 | **Dados** | Consulta o SIDRA, trata os valores e valida o resultado: 5.570 municípios e consistência contábil, com tolerância de R$ 50 mil por causa do arredondamento do IBGE. Gera os arquivos de PIB por município, estado e região |
 | **Malhas** | Lê os arquivos `.zip` e gera os três arquivos GeoJSON |
 | **Recortes** | Lê as planilhas e marca os municípios do Semiárido, do MATOPIBA e das metrópoles. Metrópole é um recorte metropolitano cuja população somada passa de 1 milhão de habitantes |
-| **Perfis** | Agrupa os municípios em 4 perfis econômicos (Agropecuário, Dependente do setor público, Industrial diversificado e Urbano de serviços) e classifica cada um em quadrantes de concentração setorial × renda |
+| **Perfis** | Agrupa os municípios em 4 perfis econômicos (Agropecuário, Dependente do setor público, Industrial diversificado e Urbano de serviços) |

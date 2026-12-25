@@ -24,6 +24,21 @@ def gini(x):
     return (2 * (pos * x).sum()) / (n * x.sum()) - (n + 1) / n
 
 
+def curva_lorenz(valores):
+    """Calcular a curva de Lorenz em % (territórios x total acumulado)."""
+    v = np.sort(np.asarray(valores, dtype=float))
+    acum = np.concatenate([[0.0], np.cumsum(v) / v.sum()])
+    x = np.linspace(0, 1, len(acum))
+    return x * 100, acum * 100
+
+
+def n_para_participacao(valores, alvo):
+    """Contar quantos maiores territórios somam a participação-alvo (0 a 1)."""
+    v = np.sort(np.asarray(valores, dtype=float))[::-1]
+    acum = np.cumsum(v) / v.sum()
+    return int(np.searchsorted(acum, alvo) + 1)
+
+
 def participacoes(df):
     """Calcular a participação de cada setor (fração do total dos setores)."""
     # Dividir cada setor pela soma dos setores
@@ -34,6 +49,13 @@ def participacoes(df):
     part.loc[negativo] = np.nan
 
     return part
+
+
+def setor_dominante(df):
+    """Identificar o setor de maior peso de cada território (coluna de SETORES)."""
+    # Território com setor negativo não tem participações e fica vazio
+    validas = participacoes(df).dropna()
+    return validas.idxmax(axis=1).reindex(df.index)
 
 
 def hhi(df, normalizar=True):
@@ -59,6 +81,13 @@ def quociente_locacional(df, referencia):
     """Calcular o quociente locacional de cada setor."""
     # Dividir a participação local pela participação de referência
     return participacoes(df).div(referencia, axis=1)
+
+
+def correlacao_renda(df, coluna):
+    """Calcular a correlação de Spearman entre uma coluna e o PIB per capita."""
+    # Vazios são ignorados pelo pandas; renda não positiva fica fora
+    valido = df[df["pib_per_capita"] > 0]
+    return valido[coluna].corr(valido["pib_per_capita"], method="spearman")
 
 
 def limites_quadrante(df):

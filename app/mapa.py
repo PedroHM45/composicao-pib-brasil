@@ -7,6 +7,7 @@ from cores import FUNDO, TEXTO_FRACO
 from dados import NIVEIS, carregar_base, carregar_malha
 from estatico import garantir_malha
 from src.config import SETORES
+from src.indicadores import setor_dominante
 from src.visual import CORES_SETORES, NOMES_SETORES
 
 # Definir a vista inicial (zoom menor mostra mais área)
@@ -47,7 +48,6 @@ CHAMADA_TEXTO = "#ffffff"
 
 # Definir nomes e colunas dos setores
 NOME = dict(zip(SETORES, NOMES_SETORES))
-PARTES = [f"part_{s}" for s in SETORES]
 CORES = [CORES_SETORES[n] for n in NOMES_SETORES]
 
 # Definir o estilo (igual em todos os níveis): hierarquia só pela espessura
@@ -65,16 +65,10 @@ def _escala_discreta(cores):
     return escala
 
 
-def _setor_dominante(base):
-    """Marcar o setor de maior participação no VAB de cada território."""
-    # Manter só territórios com participações válidas
-    valido = base[PARTES].notna().all(axis=1)
-    df = base.loc[valido].copy()
-
-    # Identificar o setor de maior peso e traduzir para o nome
-    maior = df[PARTES].idxmax(axis=1).str.replace("part_", "", regex=False)
-    df["setor_dominante"] = maior.map(NOME)
-    return df
+def _com_setor_dominante(base):
+    """Acrescentar o nome do setor dominante, só onde ele existe."""
+    df = base.assign(setor_dominante=setor_dominante(base).map(NOME))
+    return df.dropna(subset=["setor_dominante"])
 
 
 def _linhas_divisa(malha_divisa):
@@ -198,7 +192,7 @@ def _camada_fundo():
 def criar_mapa(base, geo, nivel, malha_divisa, malha_rotulo):
     """Criar o mapa do Brasil, colorido pelo setor dominante."""
     cfg = NIVEIS[nivel]
-    df = _setor_dominante(base)
+    df = _com_setor_dominante(base)
 
     # Converter o setor em número (posição na lista de setores)
     posicao = {nome: i for i, nome in enumerate(NOMES_SETORES)}

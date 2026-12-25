@@ -5,6 +5,7 @@ from componentes import br, mostrar_cartao
 from dados import carregar_base
 from graficos_dependencia import fig_dispersao, fig_regiao_porte, mapa_dependencia
 from ranking_dependencia import mostrar_ranking_dependencia
+from src.indicadores import correlacao_renda, setor_dominante
 
 COL = "part_vab_adm_publica"
 
@@ -24,11 +25,9 @@ nivel_ranking = {"Municípios": "Município", "Estados": "Estado"}[rotulo]
 
 # Preparar a base e identificar o setor de maior peso de cada município
 base = carregar_base("Município")
-partes = [c for c in base.columns if c.startswith("part_")]
-valido = base[partes].notna().all(axis=1)
-dominante = base.loc[valido, partes].idxmax(axis=1)
-n_dom = int((dominante == COL).sum())
-p_dom = n_dom / valido.sum() * 100
+dominante = setor_dominante(base).dropna()
+n_dom = int((dominante == "vab_adm_publica").sum())
+p_dom = n_dom / len(dominante) * 100
 
 # Identificar o perfil dependente: o de maior peso médio da adm. pública
 perfil_dep = base.groupby("perfil")[COL].mean().idxmax()
@@ -44,8 +43,7 @@ medianas = base.groupby("regiao")[COL].median().sort_values(ascending=False)
 por_regiao = " · ".join(f"{r} {br(v, 1)}%" for r, v in medianas.items())
 
 # Calcular a correlação entre o peso da adm. pública e a renda
-valida = base[base[COL].notna() & (base["pib_per_capita"] > 0)]
-rho = valida[COL].corr(valida["pib_per_capita"], method="spearman")
+rho = correlacao_renda(base, COL)
 
 # Dividir a página em três colunas
 col_leitura, col_grafico, col_ranking = st.columns([1, 2.4, 1.3])

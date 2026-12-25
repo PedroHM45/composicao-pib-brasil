@@ -17,6 +17,7 @@ from mapa import (
     LIMITE_LARGURA, LIMITES_MAPA, ZOOM_INICIAL,
     _camada_fundo, _escala_discreta, _linhas_divisa,
 )
+from src.indicadores import correlacao_renda
 from src.visual import ORDEM_REGIOES
 
 # Definir coluna, faixas e cores do mapa (do claro ao escuro)
@@ -154,7 +155,7 @@ def _dados_dispersao():
     """Filtrar municípios válidos e calcular medianas e correlação."""
     base = carregar_base("Município")
     df = base[base[COL].notna() & (base["pib_per_capita"] > 0)].copy()
-    rho = df[COL].corr(df["pib_per_capita"], method="spearman")
+    rho = correlacao_renda(df, COL)
     return df, df[COL].median(), df["pib_per_capita"].median(), rho
 
 

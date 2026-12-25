@@ -1,12 +1,8 @@
 """Agregação nacional e rodapé de transparência do cartão do Brasil."""
-import pandas as pd
 import streamlit as st
 
 from dados import carregar_base
-from src.config import SETORES
-
-# Definir o nome da coluna de população (ajustar se for diferente)
-COL_POP = "populacao"
+from src.tratamento import agregar
 
 # Definir as fontes e os avisos principais
 FONTES = [
@@ -26,20 +22,9 @@ AVISOS = [
 
 @st.cache_data
 def linha_brasil():
-    """Somar os municípios e montar a linha do Brasil (mesmos campos do cartão)."""
+    """Agregar os municípios em uma só linha, como nos estados e regiões."""
     base = carregar_base("Município")
-
-    # Calcular a participação de cada setor sobre o VAB somado
-    vab = base[list(SETORES)].sum()
-    partes = vab / vab.sum() * 100
-
-    # Somar PIB e população e calcular o PIB per capita (PIB em mil reais)
-    pib = base["pib"].sum()
-    pop = base[COL_POP].sum()
-
-    dados = {f"part_{s}": partes[s] for s in SETORES}
-    dados.update(pib=pib, populacao=pop, pib_per_capita=pib * 1000 / pop)
-    return pd.Series(dados)
+    return agregar(base.assign(pais="Brasil"), "pais").iloc[0]
 
 
 def texto_escala():

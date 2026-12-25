@@ -1,13 +1,12 @@
 """Página 2: concentração da riqueza (ato 1)."""
 import streamlit as st
 
-from calculos import n_para_participacao
 from componentes import br, mostrar_cartao
 from dados import carregar_base
 from graficos import fig_bolhas, fig_lorenz
 from graficos_regioes import fig_regioes
 from ranking import mostrar_ranking
-from src.indicadores import gini
+from src.indicadores import gini, n_para_participacao
 
 # Definir o estilo dos números em destaque
 CSS_LEITURA = """
