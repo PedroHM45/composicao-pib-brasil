@@ -8,9 +8,10 @@ from dados import NIVEIS, carregar_base
 from formato import br, pct
 from src.config import PISO_POP_RANKING
 
+# Em cartão estreito, o nome ocupa a primeira linha e os números, a segunda
 CSS_RANK = """
 <style>
-.card .rk{margin-top:12px;font-size:.85rem}
+.card .rk{margin-top:12px;font-size:.85rem;container-type:inline-size}
 .card .rk .cab,.card .rk .lin{display:grid;
 grid-template-columns:22px 1fr 50px 54px 50px;gap:6px;align-items:center}
 .card .rk .cab{color:var(--texto-fraco);font-size:.68rem;letter-spacing:.08em;margin-bottom:6px}
@@ -20,6 +21,12 @@ grid-template-columns:22px 1fr 50px 54px 50px;gap:6px;align-items:center}
 .card .rk .pos{color:var(--texto-fraco)}
 .card .rk .dest{font-weight:700;color:var(--ouro)}
 .card .rk .nota{color:var(--texto-fraco);font-size:.8rem;line-height:1.45;margin-top:14px}
+@container (max-width:300px){
+.card .rk .cab,.card .rk .lin{grid-template-columns:22px repeat(3,1fr)}
+.card .rk .cab span:nth-child(2){display:none}
+.card .rk .n{grid-column:2/-1}
+.card .rk .dest{grid-column:2}
+}
 </style>
 """
 
@@ -32,6 +39,9 @@ CSS_RANK_SETOR = """
 .card .rk.dep .n{
   font-size:.9rem;line-height:1.2;white-space:normal;
   overflow:visible;text-overflow:clip}
+@container (max-width:300px){
+.card .rk.dep .cab,.card .rk.dep .lin{grid-template-columns:22px repeat(2,1fr)}
+}
 </style>
 """
 

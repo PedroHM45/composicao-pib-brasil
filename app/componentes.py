@@ -12,13 +12,15 @@ TITULO_PERGUNTAS = "DOS DADOS COLETADOS SURGEM ESTAS PERGUNTAS"
 ALTURA_CARD = ALTURA        # igualar à altura do mapa
 
 # Definir as variáveis de cor (usadas como var(--nome) em todos os cartões)
+# O título encolhe em cartão estreito (cqi), para não quebrar no meio da palavra
 CSS_CARD = """
 <style>
 .card{--ouro:__OURO__;--texto-suave:__SUAVE__;--texto-fraco:__FRACO__;
 --borda:__BORDA__;--aviso:__AVISO__;
 background:__CARTAO__;color:__TEXTO__;border-radius:16px;
-padding:20px 22px;height:__ALTURA__px;box-sizing:border-box;overflow:auto}
-.card .nome{font-size:1.5rem;font-weight:700;margin-bottom:6px}
+padding:20px 22px;height:__ALTURA__px;box-sizing:border-box;overflow:auto;
+container-type:inline-size}
+.card .nome{font-size:clamp(1rem,14cqi,1.5rem);font-weight:700;margin-bottom:6px}
 .card .texto{font-size:1rem;line-height:1.55;color:__CORPO__;margin-top:14px}
 .card .sec{font-weight:700;letter-spacing:.12em;font-size:.75rem;
 color:var(--texto-suave);margin:18px 0 8px}

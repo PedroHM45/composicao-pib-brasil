@@ -4,13 +4,17 @@ Usam os dados de data/processed. Verificam se a página roda e mostra o
 conteúdo esperado, não a aparência.
 """
 from functools import cache
+from itertools import combinations
 from pathlib import Path
 
 import pytest
 from streamlit.testing.v1 import AppTest
 
+from mapa import mapa_pronto
+from mapa_base import ZOOM_INICIAL
 from src.config import SETORES
 from src.textos import PERGUNTAS
+from src.visual import CORES_SETORES
 
 APP = Path(__file__).resolve().parents[1] / "app"
 
@@ -126,6 +130,29 @@ def test_explorar_mostra_o_brasil_e_depois_o_territorio_buscado(nivel, territori
     html = texto(conferir(at.run()))
     assert f'<div class="nome">{territorio}</div>' in html
     assert '<div class="nome">Brasil</div>' not in html
+
+
+@pytest.mark.parametrize("nivel", ["Município", "Estado", "Região"])
+def test_mapa_explorar_tem_so_os_setores_na_legenda(nivel):
+    # O traço dos territórios (o primeiro) não aparece na legenda por padrão
+    _, *demais = mapa_pronto(nivel).data
+    legenda = {t.name: t.marker.color for t in demais if t.showlegend is not False}
+    assert legenda == CORES_SETORES
+
+
+def test_siglas_dos_estados_tem_espaco_no_zoom_inicial():
+    # O mapa esconde textos muito próximos; os limites são o tamanho de uma sigla
+    px_por_grau = 512 / 360 * 2 ** ZOOM_INICIAL
+    rotulos = [
+        r for t in mapa_pronto("Estado").data if t.type == "scattermap" and t.mode == "text"
+        for r in zip(t.text, t.lon, t.lat)
+    ]
+    assert len(rotulos) == 27
+    juntos = [
+        (a, b) for (a, xa, ya), (b, xb, yb) in combinations(rotulos, 2)
+        if abs(xa - xb) * px_por_grau < 21 and abs(ya - yb) * px_por_grau < 17
+    ]
+    assert not juntos
 
 
 def test_explorar_avisa_quando_nao_ha_composicao():

@@ -12,17 +12,17 @@ from src.visual import COR_SETOR, ROTULO_SETOR
 ORDEM_CARD = ["vab_servicos", "vab_adm_publica", "vab_agro", "vab_industria"]
 PARTES = [f"part_{s}" for s in ORDEM_CARD]
 
-# Definir o estilo interno do cartão de composição
+# Definir o estilo interno do cartão (legenda em duas colunas, ou uma se faltar largura)
 CSS = """
 <style>
 .card .topo{display:flex;justify-content:space-between;align-items:baseline;margin:6px 0 14px}
 .card .rotulo{font-weight:700;letter-spacing:.12em;font-size:.85rem;color:var(--texto-suave)}
 .card .fonte{color:var(--texto-fraco);font-size:.8rem;letter-spacing:.08em}
 .card .barra{display:flex;height:30px;border-radius:999px;overflow:hidden;margin-bottom:16px}
-.card .legenda{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.card .legenda{display:grid;grid-template-columns:repeat(auto-fit,minmax(max(160px,40%),1fr));gap:10px 18px}
 .card .item{display:flex;align-items:center;gap:8px;font-size:.95rem}
 .card .ponto{width:10px;height:10px;border-radius:50%;flex:none}
-.card .item .nome-setor{color:var(--texto-suave)}
+.card .item .nome-setor{color:var(--texto-suave);white-space:nowrap}
 .card .valor{margin-left:auto;font-weight:700}
 .card hr{border:none;border-top:1px solid var(--borda);margin:16px 0}
 .card .linha{display:flex;justify-content:space-between;align-items:baseline;margin:8px 0}

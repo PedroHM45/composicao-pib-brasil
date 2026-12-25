@@ -6,7 +6,10 @@ from shapely.geometry import shape
 from cores import TEXTO_FRACO
 from dados import NIVEIS, carregar_base, carregar_malha
 from estatico import garantir_malha
-from mapa_base import LIMITE_COR, LIMITE_LARGURA, escala_discreta, layout_mapa, traco_divisas
+from mapa_base import (
+    LIMITE_COR, LIMITE_LARGURA, escala_discreta, estilo_legenda, layout_mapa,
+    traco_divisas, tracos_legenda,
+)
 from src.indicadores import setor_dominante
 from src.visual import CORES_SETORES, NOMES_SETORES, ROTULO_SETOR
 
@@ -21,14 +24,18 @@ LIMIAR_LUMINANCIA = 0.30   # acima disso, usar texto escuro
 # Definir rótulos de estados pequenos: sigla -> (lon, lat) da chamada
 ROTULO_FORA = {
     "Estado": {
-        "RN": (-33.5, -5.5),
-        "PB": (-33.5, -7.0),
+        "RN": (-33.5, -4.5),
+        "PB": (-33.5, -6.5),
         "PE": (-33.5, -8.5),
-        "AL": (-33.5, -10.0),
-        "SE": (-33.5, -11.5),
+        "AL": (-33.5, -10.5),
+        "SE": (-33.5, -12.5),
     },
     "Região": {},
 }
+
+# Afastar rótulos vizinhos (graus de longitude): o mapa esconde textos próximos
+ROTULO_DESVIO = {"GO": -0.6}   # abre espaço para o DF
+
 CHAMADA_COR, CHAMADA_LARGURA = TEXTO_FRACO, 0.8
 CHAMADA_RECUO = 0.8        # graus a leste da ponta da linha, onde fica o texto
 CHAMADA_TEXTO = "#ffffff"
@@ -93,7 +100,7 @@ def _criar_rotulos(malha, base, df, cfg, coluna, tamanho, fora):
             continue
 
         lon, lat, lista = grupos[_cor_texto(cores.get(id_))]
-        lon.append(ponto.x)
+        lon.append(ponto.x + ROTULO_DESVIO.get(texto, 0))
         lat.append(ponto.y)
         lista.append(texto)
 
@@ -102,6 +109,7 @@ def _criar_rotulos(malha, base, df, cfg, coluna, tamanho, fora):
         go.Scattermap(
             lon=lon, lat=lat, mode="text", text=lista,
             textfont=dict(size=tamanho, color=cor), hoverinfo="skip",
+            showlegend=False,
         )
         for cor, (lon, lat, lista) in grupos.items() if lon
     ]
@@ -111,10 +119,12 @@ def _criar_rotulos(malha, base, df, cfg, coluna, tamanho, fora):
         tracos.append(go.Scattermap(
             lon=ch_lon, lat=ch_lat, mode="lines",
             line=dict(width=CHAMADA_LARGURA, color=CHAMADA_COR), hoverinfo="skip",
+            showlegend=False,
         ))
         tracos.append(go.Scattermap(
             lon=f_lon, lat=f_lat, mode="text", text=f_texto,
             textfont=dict(size=tamanho, color=CHAMADA_TEXTO), hoverinfo="skip",
+            showlegend=False,
         ))
     return tracos
 
@@ -158,8 +168,12 @@ def criar_mapa(base, url_malha, nivel, malha_divisa, malha_rotulo):
         ))
 
     # Montar a figura (a ordem define a sobreposição)
-    fig = go.Figure(camadas)
-    fig.update_layout(layout_mapa(showlegend=False, uirevision=nivel))
+    fig = go.Figure([*camadas, *tracos_legenda(CORES_SETORES)])
+
+    # A legenda só informa: clicar nela não esconde nada no mapa
+    legenda = estilo_legenda("Setor dominante")
+    legenda.update(itemclick=False, itemdoubleclick=False)
+    fig.update_layout(layout_mapa(legend=legenda, uirevision=nivel))
     return fig
 
 

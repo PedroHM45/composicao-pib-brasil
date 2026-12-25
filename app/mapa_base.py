@@ -9,9 +9,9 @@ from estatico import garantir_malha
 from formato import pct, rotulos_faixas
 from src.visual import ROTULO_SETOR
 
-# Definir a vista inicial (zoom menor mostra mais área)
-CENTRO = dict(lat=-14.2, lon=-51.9)
-ZOOM_INICIAL = 3.1
+# Definir a vista inicial: o Brasil inteiro cabe em janelas a partir de 1.280 px
+CENTRO = dict(lat=-14.2, lon=-53.0)
+ZOOM_INICIAL = 2.75
 ALTURA = 650   # altura comum de mapas, gráficos e cartões
 
 # Delimitar a área navegável, rente ao território
@@ -92,6 +92,25 @@ def layout_mapa(**extras):
     )
 
 
+def tracos_legenda(cores):
+    """Criar os itens da legenda (rótulo -> cor) como traços vazios."""
+    return [
+        go.Scattermap(
+            lon=[None], lat=[None], mode="markers", name=rotulo,
+            marker=dict(size=11, color=cor),
+        )
+        for rotulo, cor in cores.items()
+    ]
+
+
+def estilo_legenda(titulo):
+    """Definir a legenda dos mapas, no canto inferior esquerdo."""
+    return dict(
+        x=0.01, y=0.01, xanchor="left", yanchor="bottom",
+        bgcolor=FUNDO_LEGENDA, title=dict(text=titulo), font=dict(color=TEXTO),
+    )
+
+
 def mapa_faixas(setor, faixas, cores, titulo):
     """Criar o mapa municipal do peso de um setor na economia, em faixas."""
     coluna = f"part_{setor}"
@@ -113,20 +132,7 @@ def mapa_faixas(setor, faixas, cores, titulo):
         marker=dict(opacity=1, line=dict(width=LIMITE_LARGURA, color=LIMITE_COR)),
     )
 
-    # Criar a legenda das faixas (traços vazios, só com nome e cor)
-    legenda = [
-        go.Scattermap(
-            lon=[None], lat=[None], mode="markers", name=rotulo,
-            marker=dict(size=11, color=cor),
-        )
-        for cor, rotulo in zip(cores, rotulos_faixas(faixas), strict=True)
-    ]
-
+    legenda = tracos_legenda(dict(zip(rotulos_faixas(faixas), cores, strict=True)))
     fig = go.Figure([territorios, traco_divisas(carregar_malha("Estado")), *legenda])
-    fig.update_layout(layout_mapa(
-        legend=dict(
-            x=0.01, y=0.01, xanchor="left", yanchor="bottom",
-            bgcolor=FUNDO_LEGENDA, title=dict(text=titulo), font=dict(color=TEXTO),
-        ),
-    ))
+    fig.update_layout(layout_mapa(legend=estilo_legenda(titulo)))
     return fig
